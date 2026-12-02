@@ -1282,6 +1282,16 @@
  ],
  "dias": [
   {
+   "d": "02/12/2026",
+   "wd": "quarta-feira",
+   "sem": null,
+   "nac": null,
+   "pend": [
+    "DJEN"
+   ],
+   "fonte": "DEJESP (edição 4571) — DJEN pendente"
+  },
+  {
    "d": "01/12/2026",
    "wd": "terça-feira",
    "sem": null,
@@ -2502,6 +2512,24 @@
   }
  ],
  "nacional": [
+  {
+   "d": "01/12/2026",
+   "org": "STF",
+   "tipo": "Acórdão em informativo",
+   "num": "ADI 7.970/CE — Informativo nº 1239",
+   "forca": "vinculante",
+   "vinculante": true,
+   "ramo": "Direito Constitucional — Competência legislativa; Registros Públicos; Registro e Transferência de Veículos",
+   "afeta": [
+    "RTD"
+   ],
+   "titulo": "VEÍCULOS — LEI ESTADUAL NÃO PODE TORNAR OBRIGATÓRIO O REGISTRO NO RTD PARA TRANSFERIR VEÍCULO NO DETRAN",
+   "ementa": "É inconstitucional – por usurpação da competência privativa da União para legislar sobre trânsito e transporte e sobre registros públicos (CF/1988, art. 22, XI e XXV) – norma estadual que estabelece a obrigatoriedade de registro das operações de compra e venda ou transferência de veículos automotores em serventias de Registro de Títulos e Documentos como etapa compulsória para a efetivação da transferência perante o órgão estadual de trânsito.",
+   "resumo": "O Plenário do STF (Supremo Tribunal Federal), por maioria, declarou inconstitucional o art. 16 da Lei 14.605/2010 do Ceará (redação da Lei 14.826/2010) e, por arrastamento, o Provimento 5/2025 da Corregedoria-Geral da Justiça do Ceará, na parte em que se apoia nesse artigo. A lei cearense tornava o registro da compra e venda ou transferência de veículo no RTD (Registro de Títulos e Documentos) passagem obrigatória para a transferência no Detran. Para o STF, a matéria é de competência privativa da União (trânsito e registros públicos): o art. 134 do CTB (Código de Trânsito Brasileiro) e a Resolução Contran 809/2020 preveem três caminhos facultativos para a comunicação de venda — sistema eletrônico nacional (gratuito), o próprio Detran ou cartório —, à escolha do interessado, modelo reforçado pela Lei 15.153/2025 (art. 123, § 4º, do CTB). Efeitos modulados: a declaração vale a partir da publicação da ata de julgamento, preservados os registros feitos até então, e as serventias de RTD do Ceará devem remeter ao Detran-CE as informações dos registros feitos até essa data. Relator Ministro Cristiano Zanin, julgamento finalizado em 18/11/2026. Lido o resumo publicado no Informativo STF nº 1239; o acórdão não foi lido.",
+   "orientacao": "Apenas ciência. A decisão julga lei do Ceará; para a serventia, firma que o registro no RTD do contrato de compra e venda ou transferência de veículo é faculdade do interessado e não pode ser imposto por lei estadual como etapa da transferência no Detran.",
+   "fonte": "STF — Informativo nº 1239, de 01/12/2026 (Plenário)",
+   "fonteUrl": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1239.htm"
+  },
   {
    "d": "24/11/2026",
    "org": "STJ",
