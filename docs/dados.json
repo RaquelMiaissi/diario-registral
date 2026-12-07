@@ -1282,6 +1282,16 @@
  ],
  "dias": [
   {
+   "d": "07/12/2026",
+   "wd": "segunda-feira",
+   "sem": "DEJESP sem edição: a API não devolve edição do Caderno 1 para 07/12/2026 (consultada às 08h10 de Brasília, também com diarioFuturo=true). As edições de 02 e 04/12 designam Plantão Judiciário de 07 a 08/12/2026, o que indica dia sem expediente forense; o ato que suspende o expediente não foi localizado na leitura.",
+   "nac": null,
+   "pend": [
+    "DJEN"
+   ],
+   "fonte": "DEJESP (sem edição) — DJEN pendente"
+  },
+  {
    "d": "04/12/2026",
    "wd": "sexta-feira",
    "sem": null,
@@ -2536,6 +2546,44 @@
   }
  ],
  "nacional": [
+  {
+   "d": "01/12/2026",
+   "org": "STJ",
+   "tipo": "Acórdão em informativo",
+   "num": "ProRQF no REsp 2.162.311-AL (e REsp 2.185.076/AL e 2.190.406/AL) — Informativo nº 912",
+   "forca": "vinculante",
+   "vinculante": true,
+   "situacao": "Tese fixada em Tema de Relevância (precedente qualificado), por reafirmação de jurisprudência (art. 255-S do RISTJ — Regimento Interno do STJ)",
+   "ramo": "Direito Civil, Direito Processual Civil — Alienação fiduciária (Decreto-Lei 911/1969)",
+   "afeta": [
+    "RTD"
+   ],
+   "titulo": "ALIENAÇÃO FIDUCIÁRIA (DL 911/69) — NOTIFICAÇÃO POR E-MAIL COMPROVA A MORA SE ACEITA PELO SISTEMA DE DESTINO NO ENDEREÇO INDICADO PELO DEVEDOR; LEITURA É DISPENSADA",
+   "ementa": "(1) A notificação extrajudicial por meio eletrônico é apta a comprovar a mora do devedor fiduciante, nos termos do art. 2º, § 2º, do Decreto-Lei n. 911/1969, desde que demonstrado o envio efetivo ao endereço eletrônico indicado pelo próprio devedor no contrato ou em atualização cadastral por ele promovida, dispensada a prova da ciência pessoal e da leitura; (2) Considera-se efetivo o envio comprovado por registro técnico verificável de que a mensagem foi aceita pelo sistema de destino responsável pelo endereço indicado pelo devedor, independentemente de qualquer ato deste. Eventos posteriores à aceitação, como a não leitura, a classificação como mensagem indesejada ou a falta de acesso pelo titular, não afastam a comprovação da mora, salvo se imputáveis ao credor; e (3) Cabe ao devedor alegar e demonstrar vício concreto no envio ou no registro apresentado (art. 373, II, do CPC), ressalvada a distribuição diversa do ônus da prova nos termos do art. 373, § 1º, do CPC.",
+   "resumo": "A Segunda Seção do STJ (Superior Tribunal de Justiça), por unanimidade, julgado em 4/11/2026, Rel. Ministro João Otávio de Noronha, reafirmou a jurisprudência e fixou tese em Tema de Relevância: na alienação fiduciária de bem móvel (Decreto-Lei 911/1969), a mora pode ser comprovada por notificação extrajudicial eletrônica (e-mail ou mensagem a telefone) enviada ao endereço que o próprio devedor indicou no contrato ou em atualização cadastral. Basta o registro técnico verificável de que a mensagem foi aceita pelo sistema de destino, com remetente, destino, data, hora e resposta de aceitação; não basta captura de tela da caixa de saída nem declaração do credor. Não leitura, spam (mensagem indesejada) ou falta de acesso não afastam a mora, salvo falha imputável ao credor. A decisão diz harmonizar, sem superar, o Tema repetitivo 1.132 (basta o envio ao endereço do contrato, sem prova de recebimento). O informativo traz duas numerações: o título fala em \"Tema de Relevância 676\" e a linha do processo em \"Tema de Relevância 1488\" — divergência da própria publicação, não resolvida aqui. Lidos o destaque e as informações do inteiro teor publicados no informativo, não o acórdão. Trata da notificação feita pelo credor para a busca e apreensão de móvel; não trata da intimação do devedor fiduciante de imóvel pelo Registro de Imóveis (Lei 9.514/1997, art. 26).",
+   "orientacao": "Apenas ciência para o RI. No RTD (Registro de Títulos e Documentos), que expede notificações extrajudiciais, a tese confirma que, quando a notificação de mora é eletrônica, o que vale como prova é a aceitação pelo sistema de destino no endereço indicado pelo devedor, não a leitura. Não altera o procedimento de intimação na alienação fiduciária de imóvel.",
+   "fonte": "STJ — Informativo de Jurisprudência nº 912, de 01/12/2026 (processo.stj.jus.br)",
+   "fonteUrl": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/"
+  },
+  {
+   "d": "01/12/2026",
+   "org": "STJ",
+   "tipo": "Acórdão em informativo",
+   "num": "REsp 2.295.147-MG — Informativo nº 912",
+   "forca": "persuasivo",
+   "vinculante": false,
+   "situacao": "Julgado de turma (Segunda Turma, unânime, 17/11/2026, DJEN 24/11/2026)",
+   "ramo": "Direito Civil — Bem de família (Lei 8.009/1990)",
+   "afeta": [
+    "RI"
+   ],
+   "titulo": "BEM DE FAMÍLIA — IMPENHORABILIDADE NÃO EXIGE MORADIA OU LOCAÇÃO ANTERIOR À PENHORA; PODE SER OPOSTA SE A MORADIA FOR FIXADA NO CURSO DA EXECUÇÃO",
+   "ementa": "1. A impenhorabilidade do bem de família legal não exige, impreterivelmente, a residência pessoal ou locação do imóvel, com reversão da renda à subsistência da entidade familiar, anterior à data da penhora, devendo a proteção legal ser interpretada teleologicamente, ressalvadas hipóteses de má-fé, fraude ou abuso de direito. 2. A proteção do bem de família legal alcança obrigações anteriores e posteriores e, ressalvada a preclusão consumativa, pode ser oposta enquanto o bem integra o patrimônio do devedor, inclusive quando a moradia for fixada no curso da execução, ressalvadas as hipóteses dos arts. 4º e 5º da Lei n. 8.009/1990.",
+   "resumo": "Em embargos à execução fiscal, a Segunda Turma do STJ, Rel. Ministro Marco Aurélio Bellizze, afastou o requisito, criado pelo tribunal de origem, de que o devedor morasse no imóvel ou o alugasse antes da penhora. A Lei 8.009/1990 se interpreta pela finalidade (proteger a moradia da família): a impenhorabilidade alcança dívidas anteriores e posteriores e pode ser alegada mesmo se a moradia for fixada durante a execução, salvo má-fé, fraude ou abuso (art. 4º) e a regra do imóvel de menor valor quando há mais de um usado como moradia (art. 5º, parágrafo único). Lidos o destaque e as informações do inteiro teor publicados no informativo, não o acórdão.",
+   "orientacao": "Apenas ciência. A impenhorabilidade é decidida pelo juízo da execução; o RI registra ou cancela a penhora conforme a ordem judicial, sem examinar se o imóvel é bem de família legal.",
+   "fonte": "STJ — Informativo de Jurisprudência nº 912, de 01/12/2026 (processo.stj.jus.br)",
+   "fonteUrl": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/"
+  },
   {
    "d": "01/12/2026",
    "org": "STF",
