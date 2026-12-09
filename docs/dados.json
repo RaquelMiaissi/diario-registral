@@ -1282,6 +1282,16 @@
  ],
  "dias": [
   {
+   "d": "09/12/2026",
+   "wd": "quarta-feira",
+   "sem": null,
+   "nac": null,
+   "pend": [
+    "DJEN"
+   ],
+   "fonte": "DEJESP (edição 4574) — DJEN pendente"
+  },
+  {
    "d": "08/12/2026",
    "wd": "terça-feira",
    "sem": "DEJESP sem edição: a API não devolve edição do Caderno 1 para 08/12/2026 (consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4573, de 04/12/2026). As edições de 02 e 04/12 designam Plantão Judiciário de 07 a 08/12/2026, o que indica dia sem expediente forense; o ato que suspende o expediente não foi localizado na leitura.",
