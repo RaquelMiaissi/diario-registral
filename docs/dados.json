@@ -1282,6 +1282,16 @@
  ],
  "dias": [
   {
+   "d": "10/12/2026",
+   "wd": "quinta-feira",
+   "sem": null,
+   "nac": null,
+   "pend": [
+    "DJEN"
+   ],
+   "fonte": "DEJESP (edição 4575) — DJEN pendente"
+  },
+  {
    "d": "09/12/2026",
    "wd": "quarta-feira",
    "sem": null,
@@ -2566,6 +2576,23 @@
   }
  ],
  "nacional": [
+  {
+   "d": "09/12/2026",
+   "org": "STJ",
+   "tipo": "Acórdão em informativo",
+   "num": "REsp 2.106.293-RS — Informativo nº 913",
+   "forca": "persuasivo",
+   "vinculante": false,
+   "situacao": "Julgado de turma (Terceira Turma, unânime, 01/12/2026)",
+   "ramo": "Direito do Consumidor; Direito Civil — Sucessões",
+   "afeta": [],
+   "titulo": "MILHAS COM VALOR ECONÔMICO INTEGRAM A HERANÇA — É ABUSIVA A CLÁUSULA QUE AS CANCELA COM A MORTE DO TITULAR",
+   "ementa": "É abusiva, por colocar o consumidor em desvantagem exagerada, à luz do art. 51, inciso IV, do CDC, a cláusula de regulamento de programa de fidelidade que determina o encerramento da conta e o cancelamento das milhas com o falecimento do participante, vedando a transmissão dos pontos aos herdeiros.",
+   "resumo": "A Terceira Turma do STJ, Rel. Ministro Ricardo Villas Bôas Cueva, decidiu que os pontos de programa de fidelidade conversíveis em passagem ou produto (dotados de economicidade) são direito de crédito de natureza patrimonial (art. 83, III, do Código Civil), integram o patrimônio do titular e se transmitem aos herdeiros com a abertura da sucessão (arts. 1.784 e 1.791 do Código Civil), seja qual for a forma como foram obtidos. A cláusula do regulamento que cancela as milhas com a morte subtrai bem do acervo hereditário e é nula pelo Código de Defesa do Consumidor (CDC). Continua válida a cláusula que impede o próprio titular de vender as milhas a terceiros (REsp 2.011.456/SP), e vantagens sem expressão econômica autônoma (embarque prioritário, sala de espera, bagagem extra) não entram no patrimônio. Lidos o destaque e as informações do inteiro teor publicados no informativo, não o acórdão.",
+   "orientacao": "Apenas ciência. Não toca a qualificação no Registro de Imóveis, em Títulos e Documentos nem em Pessoas Jurídicas.",
+   "fonte": "STJ — Informativo de Jurisprudência nº 913, de 09/12/2026 (processo.stj.jus.br)",
+   "fonteUrl": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/"
+  },
   {
    "d": "01/12/2026",
    "org": "STJ",
