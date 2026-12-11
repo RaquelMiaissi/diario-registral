@@ -1,6 +1,133 @@
 {
  "acordaos": [
   {
+   "ed": "10/12/2026",
+   "num": "Apelação 0015664-49.2025.8.26.0405",
+   "com": "OSASCO",
+   "titulo": "Adjudicação compulsória contra os dois titulares: divórcio e novas núpcias posteriores não exigem certidões",
+   "resumo": {
+    "tema": "CARTA DE SENTENÇA DE ADJUDICAÇÃO COMPULSÓRIA — AMBOS OS PROPRIETÁRIOS NO POLO PASSIVO: CERTIDÃO DE CASAMENTO COM DIVÓRCIO, SEGUNDAS NÚPCIAS E PACTO DOS TRANSMITENTES NÃO SÃO EXIGÍVEIS",
+    "corpo": [
+     "O título era carta de sentença de ação de adjudicação compulsória. O registrador exigiu certidão de casamento com averbação do divórcio, certidão de segundas núpcias e eventual pacto antenupcial dos transmitentes. Como não havia prenotação eficaz, a dúvida ficou prejudicada e o recurso não foi conhecido; o CSM examinou o óbice para o caso de nova apresentação do título.",
+     "Nesse exame, a exigência foi afastada: o domínio na matrícula está em nome do casal, os dois proprietários integraram o polo passivo e a sentença definitiva supriu a declaração de vontade de ambos. A identidade e a legitimidade dos transmitentes são incontroversas, e as alterações posteriores do estado civil não interferem na transmissão determinada judicialmente, sem risco à continuidade ou à especialidade subjetiva."
+    ],
+    "orientacao": "Carta de sentença de adjudicação compulsória em que todos os titulares tabulares foram réus: não exigir certidões de divórcio, de novo casamento ou pacto antenupcial dos transmitentes só por mudança posterior do estado civil.",
+    "atencao": "A própria ementa faz a distinção: a solução não vale quando um dos cônjuges ou outro titular de direito real não participou da ação. Dúvida prejudicada — o exame do óbice é orientação para nova apresentação, não julgamento de mérito."
+   },
+   "integra": "Apelação Cível - Osasco - Apelante: João Ilário - Apelado: 1º Oficial de Registro de Imóveis e Anexos da Comarca de Osasco - Magistrado(a) Silvia Rocha (Corregedora Geral) - Não conheceram do recurso, com observação V.U.  - REGISTRO DE IMÓVEIS - INEXISTÊNCIA DE PRENOTAÇÃO EFICAZ - DÚVIDA PREJUDICADA - RECURSO NÃO CONHECIDO - EXAME DO ÓBICE PARA O CASO DE NOVA APRESENTAÇÃO DO TÍTULO - CARTA DE SENTENÇA EXTRAÍDA DE AÇÃO DE ADJUDICAÇÃO COMPULSÓRIA - EXIGÊNCIA DE CERTIDÃO DE CASAMENTO COM AVERBAÇÃO DO DIVÓRCIO, CERTIDÃO DE SEGUNDAS NÚPCIAS E EVENTUAL PACTO ANTENUPCIAL DOS TRANSMITENTES - DOMÍNIO TABULAR ATRIBUÍDO AO CASAL - AMBOS OS PROPRIETÁRIOS QUE INTEGRARAM O POLO PASSIVO DA AÇÃO ADJUDICATÓRIA - SENTENÇA DEFINITIVA SUPRIU A DECLARAÇÃO DE VONTADE DOS DOIS TITULARES - IDENTIDADE E LEGITIMIDADE DOS TRANSMITENTES INCONTROVERSAS - ALTERAÇÕES SUPERVENIENTES DO ESTADO CIVIL NÃO INTERFEREM NA TRANSMISSÃO DETERMINADA JUDICIALMENTE - INEXISTÊNCIA DE RISCO À CONTINUIDADE OU À ESPECIALIDADE SUBJETIVA - DISTINÇÃO EM RELAÇÃO AOS PRECEDENTES NOS QUAIS UM DOS CÔNJUGES OU EVENTUAL TITULAR DO DIREITO REAL NÃO PARTICIPOU DA AÇÃO.",
+   "fonte": "DJEN — TJSP, órgão Intimação de Acordãos, 10/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=00156644920258260405",
+   "djen": "2026-12-10",
+   "djenId": 811688591
+  },
+  {
+   "ed": "10/12/2026",
+   "num": "Apelação 1009082-28.2024.8.26.0477",
+   "com": "PRAIA GRANDE",
+   "titulo": "Quem arrematou só direitos de compromissário não pode vender a propriedade do imóvel",
+   "resumo": {
+    "tema": "COMPRA E VENDA COM ALIENAÇÃO FIDUCIÁRIA — TRANSMITENTES SÃO, NA MATRÍCULA, SÓ TITULARES DE DIREITOS DE COMPROMISSO ARREMATADOS: VIOLA CONTINUIDADE E DISPONIBILIDADE",
+    "corpo": [
+     "O título era instrumento particular de compra e venda com pacto adjeto de alienação fiduciária. Na matrícula, os vendedores figuravam apenas como titulares dos direitos decorrentes de compromisso de compra e venda, arrematados em hasta pública, mas pretendiam transmitir a propriedade do imóvel.",
+     "O CSM manteve a recusa por violação aos princípios da continuidade e da disponibilidade: no caso, a arrematação teve por objeto só os direitos de compromissário comprador, não o domínio. Por isso, é irrelevante discutir se a arrematação é aquisição originária ou derivada — falta correspondência entre o direito adquirido e o direito que se quer transmitir."
+    ],
+    "orientacao": "Antes de registrar venda feita por arrematante, conferir na matrícula o que foi arrematado. Se foram direitos de compromissário comprador, a venda do domínio não entra: os transmitentes só dispõem daqueles direitos."
+   },
+   "integra": "Apelação Cível - Praia Grande - Apelante: Lourdinaldo Aparecido da Costa - Apelado: Oficial de Registro de Imóveis e Anexos da Comarca de Praia Grande - Magistrado(a) Silvia Rocha (Corregedora Geral) - Negaram provimento ao recurso. V. U.  - REGISTRO DE IMÓVEIS - DÚVIDA JULGADA PROCEDENTE - INSTRUMENTO PARTICULAR DE COMPRA E VENDA COM PACTO ADJETO DE ALIENAÇÃO FIDUCIÁRIA - MATRÍCULA EM QUE OS TRANSMITENTES FIGURAM APENAS COMO TITULARES DE DIREITOS DECORRENTES DE COMPROMISSO DE COMPRA E VENDA ARREMATADOS EM HASTA PÚBLICA - PRETENSÃO DE TRANSMISSÃO DA PROPRIEDADE DO IMÓVEL - VIOLAÇÃO AOS PRINCÍPIOS DA CONTINUIDADE E DA DISPONIBILIDADE - ARREMATAÇÃO QUE, NO CASO CONCRETO, TEVE POR OBJETO APENAS DIREITOS DE COMPROMISSÁRIO COMPRADOR, NÃO O DOMÍNIO - IRRELEVÂNCIA DA DISCUSSÃO ACERCA DA NATUREZA ORIGINÁRIA OU DERIVADA DA ARREMATAÇÃO - AUSÊNCIA DE CORRESPONDÊNCIA ENTRE O DIREITO ADQUIRIDO E O DIREITO QUE SE PRETENDE TRANSMITIR - RECURSO NÃO PROVIDO.",
+   "fonte": "DJEN — TJSP, órgão Intimação de Acordãos, 10/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=10090822820248260477",
+   "djen": "2026-12-10",
+   "djenId": 811688589
+  },
+  {
+   "ed": "03/12/2026",
+   "num": "Apelação 1017983-48.2025.8.26.0477",
+   "com": "PRAIA GRANDE",
+   "titulo": "Viúvo não pode ceder a meação em imóveis determinados direto a terceiro sem partilha prévia",
+   "resumo": {
+    "tema": "ESCRITURA DE SOBREPARTILHA — CESSÃO GRATUITA DA MEAÇÃO SOBRE IMÓVEIS DETERMINADOS, COM ATRIBUIÇÃO DIRETA À PESSOA JURÍDICA CESSIONÁRIA, SEM PRÉVIA PARTILHA: IMPOSSÍVEL (CONTINUIDADE)",
+    "corpo": [
+     "Imóveis adquiridos durante casamento em comunhão universal; falecido um dos cônjuges, os bens ficaram em estado de mancomunhão. Na escritura de sobrepartilha, o viúvo cedeu gratuitamente a meação sobre imóveis determinados e os bens foram atribuídos diretamente à pessoa jurídica cessionária, sem extinguir antes a comunhão nem individualizar a parte do meeiro.",
+     "O CSM manteve a recusa: a meação não integra a herança, mas também não é fração ideal autônoma sobre cada bem do acervo. É preciso partilha prévia e o encadeamento dos atos registrais (princípio da continuidade, arts. 195 e 237 da Lei 6.015/1973).",
+     "Consenso dos interessados, recolhimento dos tributos e ausência de prejuízo a terceiros não afastam os princípios registrais. Registros feitos por outras serventias também não vinculam a qualificação do título."
+    ],
+    "orientacao": "Escritura em que o meeiro cede a meação sobre bens determinados e esses bens vão direto a terceiro: exigir a partilha prévia que individualize a parte do meeiro e o registro encadeado (partilha, depois cessão). Precedente de outra serventia que registrou caso igual não obriga."
+   },
+   "integra": "Apelação Cível - Praia Grande - Apelante: Espólio de Nair Lopes dos Santos - Apelado: Oficial de Registro de Imóveis e Anexos da Comarca de Praia Grande - Magistrado(a) Silvia Rocha (Corregedora Geral) - Negaram provimento ao recurso. V. U.  - REGISTRO DE IMÓVEIS - DÚVIDA - ESCRITURA PÚBLICA DE SOBREPARTILHA - IMÓVEIS ADQUIRIDOS NA CONSTÂNCIA DE CASAMENTO CELEBRADO SOB O REGIME DA COMUNHÃO UNIVERSAL DE BENS - FALECIMENTO DE UM DOS CÔNJUGES - ESTADO DE MANCOMUNHÃO - CESSÃO GRATUITA, PELO VIÚVO, DA MEAÇÃO SOBRE IMÓVEIS DETERMINADOS - ATRIBUIÇÃO DIRETA DOS BENS À PESSOA JURÍDICA CESSIONÁRIA, SEM PRÉVIA EXTINÇÃO DA COMUNHÃO E INDIVIDUALIZAÇÃO DA PARCELA CABENTE AO MEEIRO - IMPOSSIBILIDADE - MEAÇÃO, EMBORA NÃO INTEGRE A HERANÇA, NÃO SE CONFUNDE COM FRAÇÃO IDEAL AUTÔNOMA SOBRE CADA BEM DO ACERVO - NECESSIDADE DE PRÉVIA PARTILHA E DO CORRESPONDENTE ENCADEAMENTO DOS ATOS REGISTRAIS - PRINCÍPIO DA CONTINUIDADE - ARTIGOS 195 E 237 DA LEI N. 6.015/1973 - CONSENSO DOS INTERESSADOS, RECOLHIMENTO DOS TRIBUTOS E AUSÊNCIA DE PREJUÍZO A TERCEIROS NÃO AFASTAM A OBSERVÂNCIA DOS PRINCÍPIOS REGISTRAIS - REGISTROS EFETUADOS POR OUTRAS SERVENTIAS NÃO VINCULAM A QUALIFICAÇÃO DO TÍTULO - DÚVIDA PROCEDENTE - APELAÇÃO NÃO PROVIDA.",
+   "fonte": "DJEN — TJSP, órgão Intimação de Acordãos, 03/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=10179834820258260477",
+   "djen": "2026-12-03",
+   "djenId": 805876459
+  },
+  {
+   "ed": "03/12/2026",
+   "num": "Apelação 1010335-47.2026.8.26.0100",
+   "com": "CAPITAL",
+   "titulo": "Incorporação com unidades já atribuídas aos condôminos é disposição: com indisponibilidade ou inventário, precisa de autorização judicial",
+   "resumo": {
+    "tema": "INCORPORAÇÃO IMOBILIÁRIA E INSTITUIÇÃO DE CONDOMÍNIO COM ATRIBUIÇÃO PRÉVIA DE UNIDADES — ATO DE DISPOSIÇÃO: INDISPONIBILIDADE SOBRE FRAÇÕES OU INVENTÁRIO PENDENTE EXIGEM AUTORIZAÇÃO JUDICIAL",
+    "corpo": [
+     "Pedia-se o registro de incorporação imobiliária com atribuição prévia das unidades autônomas aos coproprietários, em condomínio edilício. Havia ordens de indisponibilidade sobre frações ideais de alguns deles e inventário judicial pendente sobre outras frações. A apelante alegava empreendimento familiar, sem fins comerciais, e que as constrições passariam para as unidades atribuídas aos devedores.",
+     "O CSM manteve as exigências: incorporação e instituição de condomínio edilício são atos de disposição patrimonial e não podem ser registrados quando contrariam ordens de indisponibilidade ou quando dependem de autorização do juízo do inventário.",
+     "A ementa ressalva que a divisão prévia do imóvel pode permitir o registro, desde que respeite as constrições existentes e não prejudique a igualdade ou a proporcionalidade dos valores dos quinhões."
+    ],
+    "orientacao": "Na incorporação com atribuição de unidades aos condôminos, pesquisar indisponibilidades e inventários sobre as frações. Havendo, exigir autorização do juízo da constrição ou do inventário — ou divisão prévia do imóvel que respeite as constrições e a proporcionalidade dos quinhões.",
+    "atencao": "A ementa fala em divisão prévia \"por decisão judicial\" (razões, item 4), mas a tese diz só \"divisão prévia\". Já registrado: em 13/11/2026 (São Joaquim da Barra) o CSM admitiu divisão amigável com indisponibilidade sobre a fração de um condômino, sem autorização do juízo, levando o gravame à nova matrícula."
+   },
+   "integra": "Apelação Cível - São Paulo - Apelante: Catarina Maria Malandrino Bonotti - Apelado: 1º Oficial de Registro de Imóveis da Comarca da Capital - Magistrado(a) Silvia Rocha (Corregedora Geral) - Negaram provimento ao recurso. V. U.  - DIREITO REGISTRAL. REGISTRO DE IMÓVEIS. DÚVIDA APELAÇÃO. INCORPORAÇÃO IMOBILIÁRIA. RECURSO NÃO PROVIDO.I. CASO EM EXAME 1. APELAÇÃO CONTRA SENTENÇA QUE MANTEVE EXIGÊNCIAS EM PROCESSO DE REGISTRO DE INCORPORAÇÃO IMOBILIÁRIA. ÓBICES FORMULADOS POR FORÇA DA ATRIBUIÇÃO PRÉVIA DE UNIDADES AUTÔNOMAS AOS COPROPRIETÁRIOS, EM REGIME DE CONDOMÍNIO EDILÍCIO, A DESPEITO DE ORDENS DE INDISPONIBILIDADE SOBRE FRAÇÕES IDEAIS DE ALGUNS DELES E DA PENDÊNCIA DE PROCESSO DE INVENTÁRIO JUDICIAL SOBRE ALGUMAS DAS FRAÇÕES IDEAIS DO IMÓVEL. ALEGAÇÃO DE QUE O EMPREENDIMENTO É FAMILIAR, SEM FINS COMERCIAIS, E DE QUE AS CONSTRIÇÕES PERMANECERIAM SOBRE AS UNIDADES ATRIBUÍDAS AOS DEVEDORES. II. QUESTÃO EM DISCUSSÃO2. A QUESTÃO EM DISCUSSÃO CONSISTE EM DETERMINAR SE A INCORPORAÇÃO IMOBILIÁRIA SOBRE O IMÓVEL, COM A PERSPECTIVA DE ATRIBUIÇÃO DAS UNIDADES AUTÔNOMAS EM REGIME DE CONDOMÍNIO EDILÍCIO, CONFIGURA ATO DE DISPOSIÇÃO PATRIMONIAL QUE DEMANDA AUTORIZAÇÃO JUDICIAL, CONSIDERANDO AS ORDENS DE INDISPONIBILIDADE EXISTENTES E OS PROCESSOS DE INVENTÁRIO PENDENTES.III. RAZÕES DE DECIDIR3. A INCORPORAÇÃO IMOBILIÁRIA E A INSTITUIÇÃO DE CONDOMÍNIO EDILÍCIO SÃO ATOS DE DISPOSIÇÃO PATRIMONIAL QUE NÃO PODEM SER REGISTRADOS QUANDO CONTRARIAM ORDENS DE INDISPONIBILIDADE OU QUANDO SUPÕEM AUTORIZAÇÃO DE JUÍZO DO INVENTÁRIO. 4. A DIVISÃO PRÉVIA DO IMÓVEL POR DECISÃO JUDICIAL PODE PERMITIR O REGISTRO, DESDE QUE RESPEITE AS CONSTRIÇÕES EXISTENTES E NÃO PREJUDIQUE A IGUALDADE OU A PROPORCIONALIDADE DOS VALORES DOS QUINHÕES DOS INTERESSADOS. IV. DISPOSITIVO E TESE5. RECURSO DESPROVIDO. TESE DE JULGAMENTO: 1. A INCORPORAÇÃO IMOBILIÁRIA E A ATRIBUIÇÃO DE UNIDADES AUTÔNOMAS SÃO ATOS DE DISPOSIÇÃO PATRIMONIAL QUE REQUEREM AUTORIZAÇÃO JUDICIAL QUANDO HÁ ORDENS DE INDISPONIBILIDADE OU INVENTÁRIO PENDENTE. 2. A DIVISÃO PRÉVIA DO IMÓVEL PODE CONTORNAR A NECESSIDADE DE AUTORIZAÇÃO DOS JUÍZOS DAS CONSTRIÇÕES OU DOS ESPÓLIOS, CONTANTO QUE SE RESPEITE A IGUALDADE OU A PROPORCIONALIDADE ENTRE OS QUINHÕES DOS INTERESSADOS.",
+   "fonte": "DJEN — TJSP, órgão Intimação de Acordãos, 03/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=10103354720268260100",
+   "djen": "2026-12-03",
+   "djenId": 805876458
+  },
+  {
+   "ed": "03/12/2026",
+   "num": "Apelação 1021004-54.2025.8.26.0114",
+   "com": "CAMPINAS",
+   "titulo": "Quitação de hipoteca assinada por procurador: os poderes têm de existir na data da quitação",
+   "resumo": {
+    "tema": "CANCELAMENTO DE HIPOTECA — QUITAÇÃO POR PROCURADOR: REGISTRADOR VERIFICA PODERES NA DATA DO ATO; FIRMA RECONHECIDA E PROCURAÇÃO POSTERIOR NÃO BASTAM",
+    "corpo": [
+     "Formal de partilha e termo de quitação de hipoteca. Os apelantes não impugnaram todos os óbices da nota devolutiva; a falta de impugnação de uma exigência, sem cumpri-la, vale como concordância e deixa a dúvida prejudicada. O recurso não foi conhecido, mas o CSM examinou o óbice impugnado para orientar futura prenotação.",
+     "Nesse exame: o cancelamento da hipoteca depende de quitação dada pelo credor ou por seu sucessor (art. 251, I, da Lei 6.015/1973). Se a quitação foi firmada por procurador, cabe ao registrador verificar a existência e a extensão dos poderes na data do ato (art. 118 do Código Civil). O reconhecimento de firma só atesta a autoria da assinatura, e procuração lavrada depois da quitação não comprova poderes para ato anterior."
+    ],
+    "orientacao": [
+     "Termo de quitação de hipoteca assinado por procurador do credor: exigir procuração que já estivesse vigente na data da quitação e que dê poderes para o ato.",
+     "Firma reconhecida no termo não supre a prova dos poderes; procuração com data posterior à quitação não serve."
+    ],
+    "atencao": "Dúvida prejudicada: o exame do óbice é orientação para futura prenotação, não julgamento de mérito. Lembra também que exigência não impugnada no recurso é tida como aceita."
+   },
+   "integra": "Apelação Cível - Campinas - Apelante: Ana Paula Soares Palombo e outro - Apelado: 2º Oficial de Registro de Imóveis e Anexos da Comarca de Campinas - Magistrado(a) Silvia Rocha (Corregedora Geral) - Não conheceram do recurso, com observação V.U.  - APELAÇÃO. DÚVIDA. REGISTRO DE IMÓVEIS. FORMAL DE PARTILHA E TERMO DE QUITAÇÃO DE HIPOTECA. AUSÊNCIA DE IMPUGNAÇÃO DE TODOS OS ÓBICES DA QUALIFICAÇÃO NEGATIVA. PERDA SUPERVENIENTE DO INTERESSE. DÚVIDA PREJUDICADA. ANÁLISE DO ÓBICE IMPUGNADO PARA ORIENTAÇÃO DE FUTURA PRENOTAÇÃO. COMPROVAÇÃO DOS PODERES DE REPRESENTAÇÃO DO CREDOR HIPOTECÁRIO. PROCURAÇÃO PÚBLICA VIGENTE NA DATA DA QUITAÇÃO. RECURSO NÃO CONHECIDO, COM OBSERVAÇÃO.1. NO PROCESSO DE DÚVIDA, A RESOLUÇÃO DO MÉRITO DEPENDE DA IMPUGNAÇÃO DE TODOS OS ÓBICES ELENCADOS PELO REGISTRADOR NA NOTA DEVOLUTIVA. A AUSÊNCIA DE IMPUGNAÇÃO A ALGUMA DAS EXIGÊNCIAS ELENCADAS, DESACOMPANHADA DO SEU CUMPRIMENTO, CONFIGURA ANUÊNCIA À EXIGÊNCIA NÃO REBATIDA, CIRCUNSTÂNCIA QUE TORNA A DÚVIDA PREJUDICADA E INVIABILIZA DE MODO ABSOLUTO O EXAME DO APELO. TODAVIA, A DESPEITO DA PREJUDICIALIDADE DA DÚVIDA, A JURISPRUDÊNCIA DO CONSELHO SUPERIOR DA MAGISTRATURA AUTORIZA A ANÁLISE DOS ÓBICES EFETIVAMENTE IMPUGNADOS PARA A ORIENTAÇÃO DE FUTURA PRENOTAÇÃO.2. O CANCELAMENTO DA HIPOTECA DEPENDE DE QUITAÇÃO OUTORGADA PELO CREDOR OU POR SEU SUCESSOR (LEI N. 6.015/1973, ART. 251, I). FIRMADA A QUITAÇÃO POR PROCURADOR, CABE AO REGISTRADOR VERIFICAR A EXISTÊNCIA E A EXTENSÃO DOS PODERES DE REPRESENTAÇÃO NA DATA DO ATO (CC, ART. 118). O RECONHECIMENTO DE FIRMA ATESTA APENAS A AUTORIA DA ASSINATURA E A PROCURAÇÃO LAVRADA APÓS A QUITAÇÃO, NÃO COMPROVA OS PODERES PARA A PRÁTICA DO ATO EM DATA ANTERIOR.3. RECURSO NÃO CONHECIDO, COM OBSERVAÇÃO PARA SUBSIDIAR EVENTUAL FUTURA PRENOTAÇÃO.",
+   "fonte": "DJEN — TJSP, órgão Intimação de Acordãos, 03/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=10210045420258260114",
+   "djen": "2026-12-03",
+   "djenId": 805876457
+  },
+  {
+   "ed": "03/12/2026",
+   "num": "Apelação 1000005-62.2026.8.26.0238",
+   "com": "IBIÚNA",
+   "titulo": "Mandado de usucapião: abrir matrícula e averbar o desfalque é tarefa do registrador, não exigência à parte",
+   "resumo": {
+    "tema": "MANDADO DE USUCAPIÃO — AQUISIÇÃO ORIGINÁRIA ROMPE O TRATO SUCESSIVO; MATRÍCULA PRÓPRIA E DESFALQUE NA ORIGEM CABEM AO REGISTRADOR; DOCUMENTOS TRIBUTÁRIOS E PLANTA BASTARAM: REGISTRO DETERMINADO",
+    "corpo": [
+     "O CSM reformou a sentença e determinou o registro do mandado judicial de usucapião extraordinária, afastando as exigências do registrador.",
+     "A usucapião é forma originária de aquisição e rompe o trato sucessivo, dispensando a continuidade. A abertura de matrícula própria e a averbação do desfalque na matrícula de origem competem ao registrador e não são providências prévias a cargo da interessada.",
+     "No caso concreto, os documentos tributários bastaram para demonstrar a natureza urbana do imóvel, e o título — com planta, memorial descritivo e certidão da Prefeitura — permitiu individualizar e localizar a área usucapida, de modo que a imprecisão na denominação das vias de acesso não impediu o registro."
+    ],
+    "orientacao": [
+     "Mandado de usucapião: não exigir da parte a abertura de matrícula nem a averbação do desfalque na matrícula de origem — o cartório faz.",
+     "Natureza urbana pode ser demonstrada por documentos tributários; divergência no nome das vias de acesso não impede o registro se planta, memorial e certidão municipal permitem localizar a área."
+    ],
+    "atencao": "Os itens 2 e 3 da tese valem \"nas circunstâncias do caso\": a suficiência dos documentos tributários e da descrição é avaliada caso a caso."
+   },
+   "integra": "Apelação Cível - Ibiúna - Apelante: Elaine Miniaci Conceição - Apelado: Oficial de Registro de Imóveis e Anexos da Comarca de Ibiúna - Magistrado(a) Silvia Rocha (Corregedora Geral) - Deram provimento ao recurso. V. U.  - EMENTA: DIREITO CIVIL. APELAÇÃO. USUCAPIÃO. MANDADO JUDICIAL. RECURSO PROVIDO.I. CASO EM EXAME1. APELAÇÃO INTERPOSTA CONTRA SENTENÇA QUE MANTEVE A NEGATIVA DE REGISTRO DO MANDADO JUDICIAL DE USUCAPIÃO.II. QUESTÃO EM DISCUSSÃO 2. A QUESTÃO EM DISCUSSÃO CONSISTE EM DETERMINAR SE AS EXIGÊNCIAS FORMULADAS PELO REGISTRADOR PARA O REGISTRO DO MANDADO DE USUCAPIÃO SÃO VÁLIDAS, CONSIDERANDO A AQUISIÇÃO ORIGINÁRIA DA PROPRIEDADE, A NATUREZA URBANA DO IMÓVEL E A SUFICIÊNCIA DOS ELEMENTOS DE SUA IDENTIFICAÇÃO.III. RAZÕES DE DECIDIR 3. A USUCAPIÃO É FORMA ORIGINÁRIA DE AQUISIÇÃO DA PROPRIEDADE, COM ROMPIMENTO DO TRATO SUCESSIVO. A ABERTURA DE MATRÍCULA PRÓPRIA E A AVERBAÇÃO DO DESFALQUE NA MATRÍCULA DE ORIGEM COMPETEM AO REGISTRADOR, NÃO CONSTITUINDO PROVIDÊNCIAS PRÉVIAS A CARGO DA INTERESSADA. 4. A NATUREZA URBANA DO IMÓVEL ESTÁ SUFICIENTEMENTE DEMONSTRADA, NO CASO CONCRETO, PELOS DOCUMENTOS TRIBUTÁRIOS APRESENTADOS, AFASTANDO A EXIGÊNCIA DE ESCLARECIMENTO ADICIONAL. 5. O TÍTULO, INSTRUÍDO COM PLANTA, MEMORIAL DESCRITIVO E CERTIDÃO EXPEDIDA PELA MUNICIPALIDADE, PERMITE INDIVIDUALIZAÇÃO DA ÁREA USUCAPIDA E A DETERMINAÇÃO DE SUA LOCALIZAÇÃO, SEM QUE A IMPRECISÃO APONTADA QUANTO ÀS VIAS DE ACESSO IMPEÇA O REGISTRO.IV. DISPOSITIVO E TESE 6. APELAÇÃO PROVIDA PARA REFORMAR A SENTENÇA E DETERMINAR O REGISTRO DO MANDADO DE USUCAPIÃO EXTRAORDINÁRIA. TESE DE JULGAMENTO: 1. A USUCAPIÃO ROMPE O TRATO SUCESSIVO, DISPENSANDO A OBSERVÂNCIA DA CONTINUIDADE. 2. OS DOCUMENTOS TRIBUTÁRIOS APRESENTADOS SÃO SUFICIENTES, NAS CIRCUNSTÂNCIAS DO CASO, PARA DEMONSTRAR A NATUREZA URBANA DO IMÓVEL. 3. A IMPRECISÃO NA DENOMINAÇÃO DAS VIAS DE ACESSO NÃO OBSTA O REGISTRO QUANDO OS DOCUMENTOS QUE INSTRUEM O TÍTULO PERMITEM IDENTIFICAR E LOCALIZAR A ÁREA USUCAPIDA.LEGISLAÇÃO CITADA:CÓDIGO DE PROCESSO CIVIL, ART. 178, INCISO I; ART. 282, §§ 1º E 2º.LEI Nº 6.015/1973, ART. 200; ART. 226; ART. 213, INCISO I, “B”.JURISPRUDÊNCIA CITADA:TJSP, APELAÇÃO CÍVEL 1000363-84.2023.8.26.0059, REL. FRANCISCO LOUREIRO, CONSELHO SUPERIOR DA MAGISTRATURA, J. 16/02/2024.TJSP, APELAÇÃO CÍVEL 1003625-71.2023.8.26.0405, REL. FRANCISCO LOUREIRO, CONSELHO SUPERIOR DA MAGISTRATURA, J. 15/08/2024.",
+   "fonte": "DJEN — TJSP, órgão Intimação de Acordãos, 03/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=10000056220268260238",
+   "djen": "2026-12-03",
+   "djenId": 805876452
+  },
+  {
    "ed": "25/11/2026",
    "num": "Apelação 1001858-54.2026.8.26.0320",
    "com": "LIMEIRA",
@@ -1282,64 +1409,56 @@
  ],
  "dias": [
   {
-   "d": "10/12/2026",
-   "wd": "quinta-feira",
-   "sem": null,
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (edição 4575) — DJEN pendente"
-  },
-  {
-   "d": "09/12/2026",
-   "wd": "quarta-feira",
-   "sem": null,
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (edição 4574) — DJEN pendente"
-  },
-  {
-   "d": "08/12/2026",
-   "wd": "terça-feira",
-   "sem": "DEJESP sem edição: a API não devolve edição do Caderno 1 para 08/12/2026 (consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4573, de 04/12/2026). As edições de 02 e 04/12 designam Plantão Judiciário de 07 a 08/12/2026, o que indica dia sem expediente forense; o ato que suspende o expediente não foi localizado na leitura.",
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (sem edição) — DJEN pendente"
-  },
-  {
-   "d": "07/12/2026",
-   "wd": "segunda-feira",
-   "sem": "DEJESP sem edição: a API não devolve edição do Caderno 1 para 07/12/2026 (consultada às 08h10 de Brasília, também com diarioFuturo=true). As edições de 02 e 04/12 designam Plantão Judiciário de 07 a 08/12/2026, o que indica dia sem expediente forense; o ato que suspende o expediente não foi localizado na leitura.",
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (sem edição) — DJEN pendente"
-  },
-  {
-   "d": "04/12/2026",
+   "d": "11/12/2026",
    "wd": "sexta-feira",
    "sem": null,
    "nac": null,
    "pend": [
     "DJEN"
    ],
-   "fonte": "DEJESP (edição 4573) — DJEN pendente"
+   "fonte": "DEJESP (edição 4576) — DJEN pendente"
+  },
+  {
+   "d": "10/12/2026",
+   "wd": "quinta-feira",
+   "sem": null,
+   "nac": 2,
+   "fonte": "DJEN + DEJESP (edição 4575)"
+  },
+  {
+   "d": "09/12/2026",
+   "wd": "quarta-feira",
+   "sem": null,
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (edição 4574)"
+  },
+  {
+   "d": "08/12/2026",
+   "wd": "terça-feira",
+   "sem": "DEJESP sem edição: a API não devolve edição do Caderno 1 para 08/12/2026 (consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4573, de 04/12/2026). As edições de 02 e 04/12 designam Plantão Judiciário de 07 a 08/12/2026, o que indica dia sem expediente forense; o ato que suspende o expediente não foi localizado na leitura.",
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (sem edição)"
+  },
+  {
+   "d": "07/12/2026",
+   "wd": "segunda-feira",
+   "sem": "DEJESP sem edição: a API não devolve edição do Caderno 1 para 07/12/2026 (consultada às 08h10 de Brasília, também com diarioFuturo=true). As edições de 02 e 04/12 designam Plantão Judiciário de 07 a 08/12/2026, o que indica dia sem expediente forense; o ato que suspende o expediente não foi localizado na leitura.",
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (sem edição)"
+  },
+  {
+   "d": "04/12/2026",
+   "wd": "sexta-feira",
+   "sem": null,
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (edição 4573)"
   },
   {
    "d": "03/12/2026",
    "wd": "quinta-feira",
    "sem": null,
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (edição 4572) — DJEN pendente"
+   "nac": 4,
+   "fonte": "DJEN + DEJESP (edição 4572)"
   },
   {
    "d": "02/12/2026",
@@ -1758,6 +1877,114 @@
  "_fonte": "DJEN (comunicaapi.pje.jus.br) e DEJESP (tjsp.jus.br/dejesp) — diários oficiais de acesso aberto.",
  "_nota": "Íntegras reproduzidas do DJEN, publicação oficial. Nomes e OAB dos advogados removidos. Fora deste arquivo: verificação do Filtro 1, triagem interna da serventia e qualquer reprodução de compilação de terceiro.",
  "alertas": [
+  {
+   "d": "11/12/2026",
+   "ed": 4576,
+   "num": "CG 1005/2026",
+   "proc": "2026/8.26.000016776.0",
+   "origem": "SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS",
+   "serv": "7º Tabelião de Notas da Capital (procurações e cartões de firma)",
+   "tipo": [
+    "Procuração",
+    "Cartão de firma (bloqueio)"
+   ],
+   "ri": false,
+   "selos": [],
+   "matriculas": [],
+   "resumo": "A 2ª Vara de Registros Públicos da Capital bloqueou duas procurações públicas lavradas no 7º Tabelião de Notas da Capital (Livro 6148, págs. 083/084 e 085, ambas de 09/01/2015), outorgadas por Alzira Bianco a Joaquim Ferraz Martins e Jorge Rocha Novais — uma com amplos poderes, outra para fins previdenciários perante o INSS (Instituto Nacional do Seguro Social) —, e os cartões de firma dos três depositados no mesmo tabelionato. O comunicado não diz o motivo do bloqueio.",
+   "obs": "A procuração de amplos poderes pode aparecer como base de título: conferir se for apresentada.",
+   "texto": "COMUNICADO CG Nº 1005/2026 PROCESSO Nº 2026/8.26.000016776.0 – SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, sobre a r. Decisão, proferida pelo referido Juiz de Direito, acerca dos bloqueios abaixo: - de Procuração Pública, lavrada junto ao 7º Tabelião de Notas da Comarca da Capital, Livro 6148, Páginas 083/084, datada de 09/01/2015, na qual figura como outorgante Alzira Bianco, inscrita no CPF nº 321.***.***-60, como outorgados Joaquim Ferraz Martins, inscrito no CPF nº 000.***.***-15, e Jorge Rocha Novais, inscrito no CPF n° 245.***.***-27, conferindo amplos poderes para representar a outorgante; - de Procuração Pública, lavrada junto ao 7º Tabelião de Notas da Comarca da Capital, Livro 6148, Página 085, datada de 09/01/2015, na qual figura como outorgante Alzira Bianco, inscrita no CPF nº 321.***.***-60, como outorgados Joaquim Ferraz Martins, inscrito no CPF nº 000.***.***-15, e Jorge Rocha Novais, inscrito no CPF° 245.***.***-27, conferindo poderes para fins previdenciários perante o INSS, podendo ainda receber quantias em nome da outorgante; - de Cartão de Firma em nome de Alzira Bianco, inscrita no CPF nº 321.***.***-60, datado de 09/01/2015, depositado perante o 7º Tabelião de Notas da Comarca da Capital; - de Cartão de Firma em nome de Joaquim Ferraz Martins, inscrito no CPF nº 000.***.***-15, datado de 23/07/2009, depositado perante o 7º Tabelião de Notas da Comarca da Capital; e - de Cartão de Firma em nome de Jorge Rocha Novais, inscrito no CPF n° 245.***.***-27, datado de 22/05/2023, depositado perante o 7º Tabelião de Notas da Comarca da Capital.",
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4576"
+  },
+  {
+   "d": "11/12/2026",
+   "ed": 4576,
+   "num": "CG 1006/2026",
+   "proc": "2026/8.26.000016888.0",
+   "origem": "SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS",
+   "serv": "Registro Civil das Pessoas Naturais do 27º Subdistrito – Tatuapé, Capital (reconhecimento de firma)",
+   "tipo": [
+    "Reconhecimento de firma",
+    "Contrato / ATPV"
+   ],
+   "ri": false,
+   "selos": [
+    "1081AA0766943",
+    "1081AA0766944"
+   ],
+   "matriculas": [],
+   "resumo": "Suposta fraude em reconhecimentos de firma atribuídos ao Registro Civil do 27º Subdistrito – Tatuapé, da Capital, dos representantes da locatária Basseifer Indústria e Comércio de Materiais para Construção Ltda. em contrato de locação não residencial de 06/08/2025, sobre imóvel na Estrada João Rodrigues de Moraes, 1305, Bairro da Lagoa, Itapecerica da Serra/SP. Houve montagem fraudulenta do ato e reutilização ou falsificação dos selos 1081AA0766943 e 1081AA0766944.",
+   "obs": "Contrato de locação pode ser levado a registro (Títulos e Documentos ou averbação/registro no Registro de Imóveis): conferir os selos se for apresentado.",
+   "texto": "COMUNICADO CG Nº 1006/2026 PROCESSO Nº 2026/8.26.000016888.0 – SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, noticiando a comunicação do Oficial de Registro Civil das Pessoas Naturais do 27º Subdistrito - Tatuapé, da referida Comarca, acerca da suposta ocorrência de fraude em reconhecimentos de firmas, atribuídos à referida Unidade, de José Rocha de Oliveira, inscrito no CPF n° 033.***.***-08, e Roberto Kazuo Suenaga, inscrito no CPF n° 038.***.***-67, representando a locatária Basseifer Indústria e Comério de Materiais para Construção LTDA, inscrita no CNPJ n° 09.***.***/0001- 23, em Contrato de Locação Não Residencial, datado de 06/08/2025, no qual figuram como locadores Josias Ricardo Faria Junior, inscrito no CPF n° 384.***.***-42, e Vanessa Josiane Faria, inscrita no CPF n° 384.***.***-70, e que tem como objeto a locação do imóvel não residencial localizado na Estrada João Rodrigues de Moraes, n° 1305, Bairro da Lagoa, Itapecerica da Serra/SP, mediante montagem fraudulenta dos elementos formadores do ato, bem como a reutilização ou falsificação dos selos n° 1081AA0766943 e n° 1081AA0766944.",
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4576"
+  },
+  {
+   "d": "11/12/2026",
+   "ed": 4576,
+   "num": "CG 1007/2026",
+   "proc": "2026/8913",
+   "origem": "FRANCISCO MORATO – JUIZ DE DIREITO DA VARA DO JUIZADO ESPECIAL CÍVEL E CRIMINAL",
+   "serv": "3º Tabelião de Notas de Osasco (reconhecimentos de firma); selos do 1º Tabelião de Notas e de Protesto de Taboão da Serra e do Registro Civil do 5º Subdistrito – Santa Efigênia, Capital",
+   "tipo": [
+    "Reconhecimento de firma",
+    "Contrato / ATPV"
+   ],
+   "ri": true,
+   "selos": [
+    "1155AA0468921",
+    "1053AA0542135",
+    "1053AA0544474"
+   ],
+   "matriculas": [],
+   "resumo": "O Oficial de Registro de Imóveis de Francisco Morato noticiou fraude em reconhecimentos de firma por semelhança atribuídos ao 3º Tabelião de Notas de Osasco em dois instrumentos particulares sobre o mesmo imóvel (Avenida Ouro Preto, 1175, Jardim Alegria, Francisco Morato): compromisso de compra e venda de 13/02/2006 e cessão de direitos possessórios de 26/02/2015. Sinal público e etiqueta fora do padrão, partes sem ficha de firma e selos reutilizados ou falsificados de outras serventias.",
+   "obs": "Caso detectado por Registro de Imóveis na qualificação: instrumento particular com firma reconhecida por semelhança — conferir selo no portal e ficha de firma.",
+   "texto": "COMUNICADO CG Nº 1007/2026 PROCESSO Nº 2026/8913 – FRANCISCO MORATO – JUIZ DE DIREITO DA VARA DO JUIZADO ESPECIAL CÍVEL E CRIMINAL A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, noticiando a comunicação do Oficial de Registro de Imóveis, Títulos e Documentos, Civil de Pessoa Jurídica e Civil das Pessoas Naturais e de Interdições e Tutelas da Sede da referida Comarca, acerca das supostas ocorrências de fraudes abaixo descritas: - em reconhecimentos de firmas por semelhança, atribuídos ao 3º Tabelião de Notas da Comarca de Osasco, do vendedor Valdemar José Antonio, inscrito no CPF n° 612.***.***-91, e do comprador Antonio de Jesus dos Santos, inscrito no CPF n° 555.***.***-00, em Contrato Particular de Compra e Venda de Imóvel, datado de 13/02/2006, e que tem como objeto imóvel localizado na Avenida Ouro Preto, 1175, Jardim Alegria, município de Francisco Morato, Comarca de Franco da Rocha/SP, tendo em vista a utilização de sinal público e etiqueta fora dos padrões da Unidade, bem como os referidos comprador e vendedor não possuem ficha de firma arquivada na Serventia, além da reutilização ou falsificação do selo n° 1155AA0468921, pertencente ao 1º Tabelião de Notas e de Protesto de Letras e Títulos da Comarca de Taboão da Serra; e - em reconhecimentos de firmas por semelhança, atribuídos ao 3º Tabelião de Notas da Comarca de Osasco, do vendedor Antonio de Jesus dos Santos, inscrito no CPF n° 555.***.***-00, e do comprador Jefferson de Oliveira, inscrito no CPF n° 104.***.***-92, em Contrato Particular de Cessão de Direitos Possessórios de Imóvel, datado de 26/02/2015, e que tem como objeto a cessão dos direitos possessórios relativos ao imóvel localizado na Avenida Ouro Preto, 1175, Jardim Alegria, município de Francisco Morato, Comarca de Franco da Rocha/SP, tendo em vista a utilização de sinal público e etiqueta fora dos padrões da Unidade, bem como os referidos comprador e vendedor não possuem ficha de firma arquivada na Serventia, além da reutilização ou falsificação dos selos n° 1053AA0542135 e n° 1053AA0544474, pertencente ao Oficial de Registro Civil das Pessoas Naturais do 5º Subdistrito - Santa Efigênia, da Comarca da Capital.",
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4576"
+  },
+  {
+   "d": "11/12/2026",
+   "ed": 4576,
+   "num": "CG 1008/2026",
+   "proc": "2026/33848",
+   "origem": "SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS",
+   "serv": "21º Tabelião de Notas da Capital (reconhecimento de firma); selo do 1º Tabelião de Notas e de Protesto de Taboão da Serra",
+   "tipo": [
+    "Reconhecimento de firma"
+   ],
+   "ri": false,
+   "selos": [
+    "1155AA0403681"
+   ],
+   "matriculas": [],
+   "resumo": "Suposta fraude em reconhecimentos de firma por semelhança atribuídos ao 21º Tabelião de Notas da Capital, dos sócios Élcio Akira Muranaka e Karina Mônica Toma Muranaka, na 15ª alteração contratual da Mini-Mercado Hortisabor Ltda., de 13/01/2026. Sócios sem ficha de firma, etiqueta e carimbo fora do padrão e selo 1155AA0403681 (do 1º Tabelião de Taboão da Serra) reutilizado ou falsificado.",
+   "obs": "Alteração contratual de sociedade empresária (registro na Junta Comercial, não no Registro Civil de Pessoas Jurídicas); conferir se aparecer como prova de representação.",
+   "texto": "COMUNICADO CG Nº 1008/2026 PROCESSO Nº 2026/33848 – SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, acerca da suposta ocorrência de fraude em reconhecimentos de firmas por semelhança, atribuídos ao 21° Tabelião de Notas da referida Comarca, dos sócios Élcio Akira Muranaka, inscrito no CPF n° 106.***.***-09 e Karina Mônica Toma Muranaka, inscrita no CPF n° 151.***.***-96, em 15ª Alteração Contratual da Sociedade Empresária Limitada da empresa Mini-Mercado Hortisabor LTDA, inscrita no CNPJ n° 09.***.***/0001-14, datada de 13/01/2026, tendo em vista que os referidos sócios não possuem ficha de firma arquivada na Serventia, bem como a utilização de etiqueta e carimbo fora dos padrões da Unidade, além da reutilização ou falsificação do selo n° 1155AA0403681, pertencente ao 1º Tabelião de Notas e de Protesto de Letras e Títulos da Comarca de Taboão da Serra.",
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4576"
+  },
+  {
+   "d": "11/12/2026",
+   "ed": 4576,
+   "num": "CG 1009/2026",
+   "proc": "2025/159132",
+   "origem": "SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS",
+   "serv": "28º Tabelião de Notas da Capital; Registro Civil do 48º Subdistrito – Vila Nova Cachoeirinha, Capital; 4º Tabelião de Notas de São José dos Campos (reconhecimentos de firma)",
+   "tipo": [
+    "Reconhecimento de firma",
+    "Procuração",
+    "Contrato / ATPV"
+   ],
+   "ri": false,
+   "selos": [
+    "RA1080AA0504700",
+    "RA1070AA650369",
+    "RA1006AA0503170"
+   ],
+   "matriculas": [],
+   "resumo": "Três reconhecimentos de firma falsos: do comprador Alceu Bruno Tocci em contrato de compra e venda de maquinário industrial de 21/01/2024 (28º Tabelião da Capital); do mesmo Alceu Bruno Tocci em procuração de 07/08/2025 com amplos poderes judiciais e extrajudiciais (Registro Civil do 48º Subdistrito – Vila Nova Cachoeirinha); e de Gilberto Passarella em declaração de prova de vida de 26/09/2024 (4º Tabelião de São José dos Campos). Em todos, signatário sem ficha de firma, padrão da serventia divergente e selo reutilizado ou falsificado.",
+   "obs": "A procuração de amplos poderes (07/08/2025) pode aparecer como base de título: conferir selo.",
+   "texto": "COMUNICADO CG Nº 1009/2026 PROCESSO Nº 2025/159132 – SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, noticiando acerca das supostas ocorrências de fraude abaixo descritas: - em reconhecimento de firma, atribuído ao 28° Tabelião de Notas da referida Comarca, do comprador Alceu Bruno Tocci, inscrito no CPF n° 114.***.***-72, em Contrato de Compra e Venda de Maquinário Industrial, datado de 21/01/2024, no qual figura como vendedor Bruno Teixeira Lamarao, inscrito no CPF n° 128.***.***-03, tendo em vista que o referido comprador não possui ficha de firma arquivada na Serventia, bem como a assinatura da escrevente e etiqueta fora dos padrões da Unidade, além da reutilização ou falsificação do selo n° RA1080AA0504700; - em reconhecimento de firma, atribuído ao Oficial de Registro Civil das Pessoas Naturais do 48º Subdistrito - Vila Nova Cachoeirinha, da referida Comarca, do outorgante Alceu Bruno Tocci, inscrito no CPF n° 114.***.***-72, em Procuração, datada de 07/08/2025, na qual figura como outorgada a advogada Juliane de Souza Silva, conferindo amplos poderes para representar o outorgante nas esferas judicial e extrajudicial, tendo em vista que o referido outorgante não possui ficha de firma arquivada na Serventia, bem como a escrevente que assinou o ato não pertence ao quadro de funcionários da Unidade, além da utilização de etiqueta e carimbo fora dos padrões da Serventia, e reutilização ou falsificação do selo n° RA1070AA650369; e - em reconhecimento de firma, atribuído ao 4º Tabelião de Notas da Comarca de São José dos Campos, do declarante Gilberto Passarella, inscrito no CPF n° 001.***.***-68, em Declaração de Prova de Vida, datada de 26/09/2024, tendo em vista que o referido signatário não possui ficha de firma arquivada na Serventia, bem como a assinatura da escrevente fora dos padrões da Unidade, além da reutilização ou falsificação do selo n° RA1006AA0503170.",
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4576"
+  },
   {
    "d": "27/11/2026",
    "ed": 4568,
@@ -2475,6 +2702,39 @@
   }
  ],
  "assis": [
+  {
+   "d": "10/12/2026",
+   "org": "Foro de Assis – 1ª Vara Cível (Juízo Corregedor Permanente)",
+   "num": "1001700-42.2026.8.26.0047",
+   "cls": "Dúvida — Cancelamento de Hipoteca (Registro de Imóveis)",
+   "parte": "Banco Industrial do Brasil S/A (interessado); Oficial de Registro de Imóveis, Títulos e Documentos e Civil de Pessoa Jurídica de Assis",
+   "tema": "Dúvida sobre a nota de exigência nº 274292 do RI de Assis, que recusou averbar o cancelamento, por perempção, das hipotecas das matrículas 28.888, 28.889, 28.890 e 31.206, porque há a execução nº 0006748-15.1997.8.26.0047 do credor hipotecário originário. A sentença manteve a recusa; em 25/11/2026 a Corregedora Geral mandou receber a apelação como recurso administrativo (cancelamento de hipoteca é averbação) e redistribuí-la à Corregedoria-Geral da Justiça depois de regularizada a procuração. Agora o juiz deu ciência às partes da baixa dos autos da Segunda Instância. A publicação não diz o resultado lá; nenhuma ordem ao Oficial e nenhum prazo.",
+   "texto": "Vistos. Ciência às partes da baixa dos autos de Segunda Instância. Int. Assis, 04 de dezembro de 2026.",
+   "fonte": "DJEN — TJSP, órgão Foro de Assis - 1ª Vara Cível (código 91968), 10/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=10017004220268260047"
+  },
+  {
+   "d": "09/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4007357-11.2026.8.26.0047",
+   "cls": "Outros procedimentos de jurisdição voluntária — Associação (registro de ata recusado pelo RCPJ de Assis)",
+   "parte": "Fernando Luiz Vieira (requerente); Associação Recreativa dos Funcionários Municipais de Assis; parecer do Oficial de Registro Civil das Pessoas Jurídicas de Assis",
+   "tema": "Pedido para reconhecer a assembleia de 11/09/2026 da associação, cuja ata teve o registro recusado pelas Notas de Exigência nº 12.987 e nº 13.111 do RCPJ de Assis; em 27/10/2026 o juiz havia pedido a manifestação do Oficial em 15 dias. Agora tomou ciência do parecer do Oficial (evento 42) e abriu vista ao Ministério Público por 15 dias. Nada novo determinado ao Oficial: apenas acompanhar.",
+   "texto": "Vistos. Evento 42: ciente do parecer do Oficial de Registro Civil das Pessoas Jurídicas da Comarca de Assis. Abrir vista ao Ministério Público para manifestação em 15 dias. Intime-se. Assis, 03 de dezembro de 2026. Luciano Antonio de Andrade, Juiz de Direito.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 09/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40073571120268260047"
+  },
+  {
+   "d": "04/12/2026",
+   "org": "Foro de Assis – 2ª Vara Cível (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "0018293-57.2012.8.26.0047",
+   "cls": "Retificação de Registro de Imóvel",
+   "parte": "Vera Lucia Penachini Yeira e outros; Iracy Claudino Pestana de Goes e outros; Orlando Grizoni; Rogerio dos Santos Grizoni (como publicado, sem indicar o polo)",
+   "tema": "O juiz mandou oficiar ao SRI (Serviço de Registro de Imóveis) \"conforme solicitado a fl. 733\". A publicação não diz o conteúdo do ofício nem fixa prazo. Ciência: pode chegar ofício ao cartório neste processo de retificação.",
+   "texto": "Vistos. Oficie-se ao SRI conforme solicitado a fl.733. Int. Assis, 03 de dezembro de 2026.",
+   "fonte": "DJEN — TJSP, órgão Foro de Assis - 2ª Vara Cível (código 92075), 04/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=00182935720128260047"
+  },
   {
    "d": "02/12/2026",
    "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
@@ -3240,6 +3500,155 @@
  "_complementos_aplicados": [
   "complemento-2026-11-16-djen-13-e-16-11",
   "complemento-2026-11-30-djen-26-a-30-11",
-  "complemento-2026-12-02-djen-01-e-02-12"
+  "complemento-2026-12-02-djen-01-e-02-12",
+  "complemento-2026-12-10-djen-03-a-10-12"
+ ],
+ "origem": [
+  {
+   "cls": "1",
+   "st": "em uso",
+   "stc": "ok",
+   "nome": "DJEN — acórdãos do Conselho Superior da Magistratura",
+   "secoes": [
+    "DJEN",
+    "CNJ",
+    "TJSP",
+    "Intimação de Acordãos",
+    "órgão 92345"
+   ],
+   "onde": "Diário de Justiça Eletrônico Nacional, mantido pelo Conselho Nacional de Justiça (CNJ). O Tribunal de Justiça de São Paulo publica ali a intimação de cada acórdão do Conselho Superior em matéria registral, no órgão “Intimação de Acordãos” (código 92345). Esse órgão contém exatamente o conjunto dos acórdãos registrais — não precisa de filtro nenhum: tudo o que sai nele é apelação cível ou embargos de declaração em dúvida, suscitação, retificação ou procedimento registral, com o(a) Corregedor(a) Geral como relator(a).",
+   "traz": "Partes, comarca, relator(a), resultado do julgamento (“Deram provimento ao recurso. V. U.”), a ementa inteira e, quando há, as seções “Legislação citada” e “Jurisprudência citada”. É o texto da aba Acórdãos publicados. Média de 1.300 caracteres por decisão.",
+   "nao": "O inteiro teor — relatório e voto — não é publicado em diário nenhum; fica nos autos. Também não traz o número do voto.",
+   "acesso": "Consulta pública, sem senha, pela interface de comunicações do PJe: comunicaapi.pje.jus.br/api/v1/comunicacao, com siglaTribunal=TJSP e orgaoId=92345, filtrando por dataDisponibilizacaoInicio e dataDisponibilizacaoFim; ou por numeroProcesso (20 dígitos) para um processo específico — é o que o botão “Ver no DJEN” abre. Página de 100 itens; o campo count da resposta devolve o tamanho da página, não o total, então se pagina até vir menos de 100. Sob consultas rápidas em sequência a API devolve HTML em vez de JSON: conferir o tipo da resposta e repetir com pausa.",
+   "ritmo": "Os acórdãos saem em lotes, no dia em que o Tribunal libera a intimação — em setembro e outubro de 2026: 08/09 (8), 11/09 (1), 14/09 (5), 28/09 (10), 09/10 (2), 19/10 (4) e 26/10 (10). Há dias e semanas sem nenhum. Embargos de declaração ficam sob o número do processo principal, sem o sufixo /50000.",
+   "prova": "Conferido processo por processo: os 40 acórdãos desta página foram localizados no DJEN pelo número, e a data de cada um é a da publicação lá (data_disponibilizacao). De 01/09 a 22/10/2026 o órgão 92345 reproduziu 30 de 30 acórdãos que o serviço de curadoria então assinado havia publicado, sem perda e sem sobra.",
+   "alinea": "Alimenta a alínea <b>a</b> do item 65 das NSCGJ"
+  },
+  {
+   "cls": "2",
+   "st": "em uso",
+   "stc": "ok",
+   "nome": "DEJESP — atos da Corregedoria Geral da Justiça",
+   "secoes": [
+    "DEJESP",
+    "TJSP",
+    "Caderno 1 — Administrativo",
+    "idCaderno 10",
+    "Subseção III",
+    "EXTRAJUDICIAL",
+    "Dicoge 1",
+    "Dicoge 3.1",
+    "Dicoge 5.1"
+   ],
+   "onde": "Diário Eletrônico da Justiça do Estado de São Paulo, publicado pelo próprio Tribunal em tjsp.jus.br/dejesp. Entrou no ar em 23/07/2025 e substituiu o Caderno 1 — Administrativo do antigo DJe. Os atos da Corregedoria estão no Caderno 1 — Administrativo, Seção I, Subseção III (Atos e comunicados da Corregedoria Geral da Justiça), dividida em dois blocos: JUDICIAL (Dicoge 2 — fica fora) e EXTRAJUDICIAL (Dicoge 1, 3.1 e 5.1 — é o que se lê). Dicoge é a Diretoria da Corregedoria Geral; o número identifica a divisão de origem.",
+   "traz": "Processos CG e PJECOR (decisões da Corregedora-Geral: vacâncias, interinidades, recursos administrativos), comunicados CG (alertas de fraude em reconhecimento de firma, procuração, certidão; bloqueios de cartão de firma; orientações gerais), portarias, editais de correição ordinária e designações de corregedores permanentes.",
+   "nao": "Não traz acórdão do Conselho Superior — esses estão só no DJEN. Em dia sem expediente não há edição (em 30/10/2026 não houve Caderno 1; a última edição foi a 4550, de 29/10).",
+   "acesso": "Consulta pública, sem senha, em três passos pela API do diário (www.tjsp.jus.br/atcapi/dje/v1/): (1) caderno/descricoes/pesquisa-avancada, por data, devolve a edição do dia (idEdicao, idVolume); (2) caderno/descricoes/secoes, com idCaderno=10 e a edição, devolve o sumário com a página de cada seção — daí se pegam só as seções Dicoge; (3) caderno/paginado/pesquisa-avancada (POST) devolve o texto corrido das páginas pedidas. Nunca se adivinha faixa de páginas: em 20/10/2026 uma heurística leu 72 páginas em vez de 7. A busca por palavra é OU entre os termos — “Comarca de Assis” devolve a edição inteira —, por isso a busca por Assis é feita no texto já extraído.",
+   "ritmo": "Uma edição por dia útil, numerada em sequência (4545 em 22/10, 4547 em 26/10, 4548 em 27/10, 4549 em 28/10, 4550 em 29/10/2026). O bloco EXTRAJUDICIAL varia de zero a dezenas de atos; a edição de 20/10 trouxe 25.",
+   "prova": "Conferido na edição 4545, de 22/10/2026: o Processo nº 0000933-56.2026.8.26.0100 está na página 21, sob EXTRAJUDICIAL → Dicoge 5.1; o mesmo processo buscado no DJEN devolve zero. Nas edições de 20, 21 e 22/10/2026 a leitura direta recuperou 32 de 32 atos que o serviço de curadoria então assinado havia publicado.",
+   "alinea": "Alimenta a alínea <b>b</b> do item 65 das NSCGJ"
+  },
+  {
+   "cls": "3",
+   "st": "lido — só ciência",
+   "stc": "meio",
+   "nome": "DEJESP — Presidência, SEMA e sessões do Conselho Superior",
+   "secoes": [
+    "DEJESP",
+    "Caderno 1 — Administrativo",
+    "Seção I",
+    "Subseção I",
+    "SEMA 1.1.2",
+    "SEMA 1.3",
+    "Seção II"
+   ],
+   "onde": "No mesmo Caderno 1 do DEJESP: a Seção I, Subseção I (Atos e comunicados da Presidência) e a Seção II (Conselho Superior da Magistratura — Julgamentos, rótulo SEMA 1.1.2). SEMA é a Secretaria da Magistratura do Tribunal.",
+   "traz": "Suspensões de expediente e comunicados da Presidência (SEMA 1.3); resultados das sessões virtuais do Conselho Superior (SEMA 1.1.2) — ofícios de diretores de fórum, permutas de juízes, auxílio-sentença, autorizações de residência.",
+   "nao": "O resultado de sessão não é acórdão: lista pedidos administrativos deferidos ou negados, sem ementa nem tese. Os acórdãos em matéria registral saem só no DJEN.",
+   "acesso": "Mesma API do DEJESP; essas seções aparecem no sumário da edição com as suas páginas.",
+   "prova": "Conferido na edição 4545, de 22/10/2026 (comunicados nº 284 e 285/2026 da Presidência, página 11) e na 4548, de 27/10/2026 (resultado da 52ª sessão virtual do CSM, página 13).",
+   "alinea": "Entra na triagem como ciência quando toca o expediente das serventias (suspensão de expediente, por exemplo); não gera destaque"
+  },
+  {
+   "cls": "4",
+   "st": "fora da triagem",
+   "stc": "fora",
+   "nome": "DJEN — 1ª e 2ª Varas de Registros Públicos da Capital",
+   "secoes": [
+    "DJEN",
+    "Foro Central Cível",
+    "1ª Vara de Registros Públicos — órgão 93296",
+    "2ª Vara de Registros Públicos — órgão 93416"
+   ],
+   "onde": "No DJEN, os órgãos “Foro Central Cível — 1ª Vara de Registros Públicos” (código 93296) e “2ª Vara de Registros Públicos” (código 93416).",
+   "traz": "Movimentação processual de primeira instância: dúvidas, retificações de registro, pedidos de providências — mais de duzentos itens por dia, a maior parte andamento (“abra-se vista”, “defiro o prazo”, “defiro a gratuidade”).",
+   "nao": "Não são precedente. São decisões do juiz corregedor permanente da Capital, que valem para as serventias da Capital e não vinculam outra comarca.",
+   "acesso": "Mesma API do DJEN, trocando o orgaoId. A seleção do que importaria ali é editorial, não mecânica: uma regra de exclusão por assunto e por verbo de andamento foi estudada (iv_regra.py) e guardada inativa.",
+   "prova": "Conferido pelo número do processo: 1015423-66.2026.8.26.0100 (1ª Vara) e 1003789-73.2026.8.26.0100 (2ª Vara) aparecem no DJEN em 15/09/2026.",
+   "alinea": "Fora da triagem por decisão de 22/10/2026: o que for relevante sobe por apelação e chega como acórdão do Conselho Superior (fonte 1)"
+  },
+  {
+   "cls": "5",
+   "st": "não publicado",
+   "stc": "fora",
+   "nome": "Inteiro teor dos acórdãos (relatório e voto)",
+   "secoes": [
+    "autos do processo",
+    "e-SAJ — consulta de julgados (não testado)"
+   ],
+   "onde": "Não está em diário oficial nenhum. O que o DJEN publica é a intimação do acórdão (fonte 1); o relatório e o voto ficam nos autos. O Tribunal mantém uma consulta pública de julgados de segundo grau (e-SAJ), que disponibiliza o PDF dos acórdãos.",
+   "traz": "Nos autos: o acórdão completo, com número do voto, relatório e fundamentação — no caso de Andradina, 11 páginas contra 1.300 caracteres na intimação.",
+   "nao": "Não se sabe, sem testar, se os acórdãos do Conselho Superior em dúvida registral estão disponíveis na consulta de julgados e se o PDF abre sem verificação de segurança. Enquanto não for testado, não é fonte.",
+   "acesso": "Pendente de teste. Se houver verificação de segurança (CAPTCHA), o acesso não é automatizado.",
+   "prova": "",
+   "alinea": "Não utilizado. A aba Acórdãos publicados avisa, em cada texto, que mostra o acórdão como publicado, não o inteiro teor"
+  },
+  {
+   "cls": "6",
+   "st": "encerrado em 22/07/2025",
+   "stc": "enc",
+   "nome": "DJe antigo — Caderno 1 Administrativo",
+   "secoes": [
+    "dje.tjsp.jus.br/cdje"
+   ],
+   "onde": "O antigo Diário da Justiça Eletrônico do TJSP. O Caderno 1 — Administrativo foi extinto e a última edição é a de 22/07/2025; no dia seguinte o DEJESP (fonte 2) tomou o lugar.",
+   "traz": "Só o acervo até 22/07/2025.",
+   "nao": "A consulta por data devolve sempre 22/07/2025, qualquer que seja a data pedida. Não é bloqueio nem defeito: é a última edição que existe.",
+   "acesso": "Consulta pública; serve apenas para atos anteriores a 23/07/2025.",
+   "prova": "Conferido em 22/10/2026 pedindo várias datas de 2026 — todas devolveram 22/07/2025.",
+   "alinea": "Fonte histórica. Não entra na varredura diária"
+  },
+  {
+   "cls": "7",
+   "st": "não utilizável",
+   "stc": "enc",
+   "nome": "DOE-SP — Diário Oficial do Estado",
+   "secoes": [
+    "do-api-web-search.doe.sp.gov.br"
+   ],
+   "onde": "O Diário Oficial do Estado de São Paulo, da Imprensa Oficial. Os atos do Judiciário paulista não saem nele — saem no DEJESP.",
+   "traz": "Nada do que interessa à varredura: a consulta respondeu com o envelope correto e totalItems igual a zero em todas as tentativas.",
+   "nao": "Não traz atos da Corregedoria nem acórdãos do Conselho Superior.",
+   "acesso": "Consulta pública testada em 22/10/2026.",
+   "prova": "Todas as buscas devolveram zero resultados.",
+   "alinea": "Descartado"
+  },
+  {
+   "cls": "8",
+   "st": "assinatura encerrada em 26/10/2026",
+   "stc": "enc",
+   "nome": "INR Publicações — Classificador INR SP",
+   "secoes": [
+    "serviço pago",
+    "recorte do DJEN e do DEJESP",
+    "cinco classificadores"
+   ],
+   "onde": "Boletim diário pago que recortava os dois diários oficiais (fontes 1 e 2) e agrupava os atos em cinco classificadores: I (CSM e Presidência), II e III (Corregedoria), III Especial (escrituras e procurações) e IV (Varas de Registros Públicos). Não produzia ato nenhum; cada item trazia a marcação da fonte de origem e da data.",
+   "traz": "Trazia a seleção pronta e, nos acórdãos, trechos do inteiro teor montados à mão (com número do voto). Racionava cinco acórdãos por edição e publicava o restante nos dias seguintes — por isso, em 26/10/2026, a data de 10 acórdãos desta página voltou para a data real do DJEN.",
+   "nao": "Era a única fonte com custo e com senha; sofria bloqueios por IP (“Verificação de segurança”, 22 e 23/10/2026) e dependia de sessão de assinante.",
+   "acesso": "Encerrado por decisão do Oficial e da coordenação em 26/10/2026, depois de a leitura direta dos diários ter reproduzido 30 de 30 acórdãos e 32 de 32 atos da Corregedoria, com perda zero. O material do período (01/09 a 26/10/2026) está guardado como arquivo inativo, fora das páginas.",
+   "prova": "Validação de 01/09 a 22/10/2026, processo por processo, contra 35 edições. O texto do DJEN é igual ou maior que o do boletim e traz “Legislação citada” e “Jurisprudência citada”, que ele cortava.",
+   "alinea": "Fonte anterior do projeto. Nada do que ele produzia é usado desde 26/10/2026"
+  }
  ]
 }
