@@ -1409,24 +1409,28 @@
  ],
  "dias": [
   {
-   "d": "14/12/2026",
-   "wd": "segunda-feira",
+   "d": "15/12/2026",
+   "wd": "terça-feira",
    "sem": null,
    "nac": null,
    "pend": [
     "DJEN"
    ],
-   "fonte": "DEJESP (edição 4577) — DJEN pendente"
+   "fonte": "DEJESP (edição 4578) — DJEN pendente"
+  },
+  {
+   "d": "14/12/2026",
+   "wd": "segunda-feira",
+   "sem": null,
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (edição 4577)"
   },
   {
    "d": "11/12/2026",
    "wd": "sexta-feira",
    "sem": null,
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (edição 4576) — DJEN pendente"
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (edição 4576)"
   },
   {
    "d": "10/12/2026",
@@ -2713,6 +2717,28 @@
  ],
  "assis": [
   {
+   "d": "14/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4006510-09.2026.8.26.0047",
+   "cls": "Consignação em Pagamento — alienação fiduciária (procedimento extrajudicial prenotado no RI de Assis)",
+   "parte": "Wilton Franco da Silva (autor); Banco Bradesco S.A. (réu); Registro de Imóveis de Assis (destinatário do ofício)",
+   "tema": "Sentença de procedência: declarou ineficaz a intimação extrajudicial de 16/09/2026 e o procedimento extrajudicial prenotado sob nº 277.886 no RI de Assis (matrícula 41.296) e mandou oficiar ao Registro de Imóveis de Assis para encerrar esse procedimento e cancelar as anotações que decorram exclusivamente dele, preservado o registro da garantia fiduciária. A cópia da sentença assinada digitalmente serve como ofício. A publicação não fixa prazo ao Oficial nem diz se houve trânsito em julgado.",
+   "texto": "Sentença. Ante o exposto, os termos do art. 487, inciso I, do Código de Processo Civil, JULGO PROCEDENTES os pedidos, para: Declarar quitadas as prestações nº 69 a 72 da Cédula de Crédito Bancário nº 237/413.193.499, pagas em 20/08/2026; Declarar inexigível a cobrança de R$ 4.865,60, tal como formulada na intimação extrajudicial de 16/09/2026, bem como eventuais diferenças relativas às prestações ora declaradas quitadas e as custas, despesas, honorários de cobrança e demais encargos decorrentes do respectivo procedimento extrajudicial; Declarar a ineficácia da referida intimação e do procedimento extrajudicial prenotado sob nº 277.886 perante o Registro de Imóveis de Assis; Declarar injustificada a recusa ao recebimento das prestações condicionada ao pagamento das despesas extrajudiciais e julgar procedente a consignação das prestações nº 73 a 75, declarando extintas as respectivas obrigações e cessada eventual mora do autor a partir dos depósitos realizados nos eventos 11, 22 e 37, nos termos dos arts. 540 e 546 do Código de Processo Civi; Condenar o requerido a se abster de declarar o vencimento antecipado do contrato, executar a garantia fiduciária, consolidar a propriedade, promover leilão extrajudicial ou inscrever o nome do autor em cadastros restritivos de crédito com fundamento nas obrigações ora declaradas extintas ou inexigíveis, sob pena de multa de R$ 2.000,00 por ato de descumprimento praticado após sua intimação pessoal, limitada, inicialmente, a R$ 20.000,00; Condenar o requerido a restabelecer, no prazo de 5 (cinco) dias úteis contados de sua intimação pessoal, os meios ordinários de pagamento e a receber regularmente as prestações vincendas, mediante débito em conta ou disponibilização de boletos, sem exigir as diferenças, despesas ou encargos declarados inexigíveis nesta sentença, sob pena de multa diária de R$ 200,00, limitada, inicialmente, a R$ 10.000,00; Condenar o requerido ao pagamento de indenização por danos morais de R$ 5.000,00, corrigida monetariamente pelo IPCA desde o arbitramento e acrescida de juros moratórios, desde a citação, pela taxa legal prevista no art. 406 do Código Civil (arts. 389, parágrafo único, e 405 do Código Civil e Súmula nº 362 do STJ). Confirmar a tutela de urgência nos limites desta sentença, autorizando o autor a depositar judicialmente as prestações que vencerem no curso do processo, observado o prazo do art. 541 do Código de Processo Civil, enquanto não restabelecidos os meios ordinários de pagamento. Fica ressalvada a adoção das medidas contratuais e legais relativas a eventual inadimplemento distinto daquele examinado nestes autos. Intime-se pessoalmente o requerido para cumprimento das obrigações de fazer e de não fazer, observado o Tema Repetitivo nº 1.296 do Superior Tribunal de Justiça. Oficie-se ao Registro de Imóveis de Assis para encerramento do procedimento extrajudicial prenotado sob nº 277.886, referente ao imóvel objeto da matrícula nº 41.296, e cancelamento de eventuais anotações exclusivamente decorrentes desse procedimento, preservado o registro da garantia fiduciária. Autorizo o levantamento, pelo requerido, independentemente do trânsito em julgado, dos valores depositados nos eventos 11, 22 e 37, acrescidos dos respectivos rendimentos, mediante apresentação do formulário de mandado de levantamento eletrônico, observada a imputação às prestações correspondentes. A cópia desta sentença assinada digitalmente servirá como ofício. Diante da sucumbência, condeno o requerido ao pagamento das custas e despesas processuais e dos honorários advocatícios, fixados em 15% sobre a soma do valor atualizado da indenização e do proveito econômico correspondente à cobrança declarada inexigível. P.I.C.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 14/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40065100920268260047"
+  },
+  {
+   "d": "14/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4000498-76.2026.8.26.0047",
+   "cls": "Usucapião",
+   "parte": "Ney Pauletto Junior (autor); Oficial de Registro de Imóveis de Assis (parecer)",
+   "tema": "O juiz tomou ciência dos documentos juntados pelo autor (evento 69) e abriu vista ao Oficial do Registro de Imóveis para novo parecer, no prazo de 30 dias.",
+   "texto": "Vistos. Evento n° 69: ciente dos documentos juntados pela parte autora. Vista ao Oficial do Registro de Imóveis para novo parecer em 30 dias. Int. Assis, 10 de dezembro de 2026. Luciano Antonio de Andrade, Juiz de Direito.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 14/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40004987620268260047"
+  },
+  {
    "d": "10/12/2026",
    "org": "Foro de Assis – 1ª Vara Cível (Juízo Corregedor Permanente)",
    "num": "1001700-42.2026.8.26.0047",
@@ -3511,7 +3537,8 @@
   "complemento-2026-11-16-djen-13-e-16-11",
   "complemento-2026-11-30-djen-26-a-30-11",
   "complemento-2026-12-02-djen-01-e-02-12",
-  "complemento-2026-12-10-djen-03-a-10-12"
+  "complemento-2026-12-10-djen-03-a-10-12",
+  "complemento-2026-12-14-djen-11-e-14-12"
  ],
  "origem": [
   {
