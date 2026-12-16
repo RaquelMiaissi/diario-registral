@@ -1409,6 +1409,16 @@
  ],
  "dias": [
   {
+   "d": "16/12/2026",
+   "wd": "quarta-feira",
+   "sem": null,
+   "nac": null,
+   "pend": [
+    "DJEN"
+   ],
+   "fonte": "DEJESP (edição 4579) — DJEN pendente"
+  },
+  {
    "d": "15/12/2026",
    "wd": "terça-feira",
    "sem": null,
