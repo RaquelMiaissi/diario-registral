@@ -1409,6 +1409,16 @@
  ],
  "dias": [
   {
+   "d": "17/12/2026",
+   "wd": "quinta-feira",
+   "sem": null,
+   "nac": null,
+   "pend": [
+    "DJEN"
+   ],
+   "fonte": "DEJESP (edição 4580) — DJEN pendente"
+  },
+  {
    "d": "16/12/2026",
    "wd": "quarta-feira",
    "sem": null,
@@ -1901,6 +1911,90 @@
  "_fonte": "DJEN (comunicaapi.pje.jus.br) e DEJESP (tjsp.jus.br/dejesp) — diários oficiais de acesso aberto.",
  "_nota": "Íntegras reproduzidas do DJEN, publicação oficial. Nomes e OAB dos advogados removidos. Fora deste arquivo: verificação do Filtro 1, triagem interna da serventia e qualquer reprodução de compilação de terceiro.",
  "alertas": [
+  {
+   "d": "17/12/2026",
+   "ed": 4580,
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4580",
+   "num": "CG 1020/2026",
+   "proc": "2026/61001",
+   "origem": "SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS",
+   "serv": "Registro Civil das Pessoas Naturais do 36º Subdistrito – Vila Maria (Capital) e 4º Tabelião de Notas de Guarulhos",
+   "tipo": [
+    "Reconhecimento de firma",
+    "Contrato / ATPV"
+   ],
+   "ri": false,
+   "selos": [],
+   "matriculas": [],
+   "resumo": "A 2ª Vara de Registros Públicos da Capital comunicou dois reconhecimentos de firma por autenticidade falsos na mesma ATPV (Autorização para Transferência de Propriedade de Veículo), de 29/12/2020, do veículo VW/Voyage placa GCU0557: o do comprador, atribuído ao Registro Civil do 36º Subdistrito – Vila Maria, feito por montagem fraudulenta, e o da vendedora, atribuído ao 4º Tabelião de Notas de Guarulhos, onde ela não tem ficha de firma e a etiqueta, o carimbo e o selo fogem do padrão da unidade.",
+   "obs": null,
+   "texto": "COMUNICADO CG Nº 1020/2026 PROCESSO Nº 2026/61001 – SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, acerca das supostas ocorrências de fraudes abaixo descritas: - em reconhecimento de firma por autenticidade, atribuído ao Oficial de Registro Civil das Pessoas Naturais do 36º Subdistrito - Vila Maria, da referida Comarca, do comprador Eduardo Carlos da Silva, inscrito no CPF n° 136.***.***-62, em Autorização para Transferência de Propriedade de Veículo – ATPV, datada de 29/12/2020, do veículo VW/ VOYAGE TL MB, placa GCU0557, Renavam n° 01077960341, na qual figura como vendedora Shirley Sabino Coelho, inscrita no CPF n° 304.***.***-76, mediante montagem fraudulenta dos elementos formadores do ato; e - em reconhecimento de firma por autenticidade, atribuído ao 4º Tabelião de Notas da Comarca de Guarulhos, da vendedora Shirley Sabino Coelho, inscrita no CPF n° 304.***.***-76, em Autorização para Transferência de Propriedade de Veículo – ATPV, datada de 29/12/2020, do veículo VW/ VOYAGE TL MB, placa GCU0557, Renavam n° 01077960341, na qual figura como comprador Eduardo Carlos da Silva, inscrito no CPF n° 136.231.758-62, tendo em vista que a referida vendedora não possui ficha de firma arquivada na Serventia, bem como a utilização de etiqueta, carimbo e selo fora dos padrões da Unidade."
+  },
+  {
+   "d": "17/12/2026",
+   "ed": 4580,
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4580",
+   "num": "CG 1021/2026",
+   "proc": "2026/8.26.000008484.9",
+   "origem": "INDAIATUBA – JUIZ DE DIREITO DA 5ª VARA CÍVEL",
+   "serv": "Registro Civil das Pessoas Naturais e de Interdições e Tutelas da Sede de Indaiatuba",
+   "tipo": [
+    "Certidão de casamento"
+   ],
+   "ri": false,
+   "selos": [],
+   "matriculas": [
+    "115717 01 55 2020 2 00086 097 0015621 72"
+   ],
+   "resumo": "Certidão de casamento falsa atribuída ao Registro Civil das Pessoas Naturais da sede de Indaiatuba (Livro B nº 086, fls. 097, ordem 15.621, de 31/03/2021), com papel de segurança, selo, carimbo e assinatura da escrevente fora do padrão da unidade. A matrícula listada é a do registro civil, não de imóvel.",
+   "obs": "Certidão de casamento instrui qualificação subjetiva (estado civil, regime de bens): conferir se for apresentada.",
+   "texto": "COMUNICADO CG Nº 1021/2026 PROCESSO Nº 2026/8.26.000008484.9 – INDAIATUBA – JUIZ DE DIREITO DA 5ª VARA CÍVEL A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, noticiando a comunicação do Oficial de Registro Civil das Pessoas Naturais e de Interdições e Tutelas da Sede da Comarca de Indaiatuba, acerca da suposta ocorrência de fraude em Certidão de Casamento, atribuída à referida Unidade, de Marcelo José Chieus e Wemerson Ribeiro da Silva, matrícula n° 115717 01 55 2020 2 00086 097 0015621 72, datada de 31/03/2021, livro B n° 086, fls. 097, n° de ordem 15.621, tendo em vista a utilização de papel de segurança, selo, carimbo e assinatura da escrevente fora dos padrões da Unidade."
+  },
+  {
+   "d": "17/12/2026",
+   "ed": 4580,
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4580",
+   "num": "CG 1022/2026",
+   "proc": "2026/8.26.000017524.0",
+   "origem": "SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS",
+   "serv": "9º Tabelião de Protesto de Letras e Títulos da Capital (selo atribuído ao 1º Tabelião de Notas e de Protesto de Taboão da Serra)",
+   "tipo": [
+    "Reconhecimento de firma",
+    "Selo",
+    "Compromisso de compra e venda"
+   ],
+   "ri": true,
+   "selos": [
+    "1155AA0403684"
+   ],
+   "matriculas": [
+    "93.579 (10º RI da Capital)"
+   ],
+   "resumo": "Reconhecimento de firma por semelhança falso, atribuído ao 9º Tabelião de Protesto da Capital, do vendedor em instrumento particular de compromisso de compra e venda de 15/04/2009, que tem por objeto 50% do imóvel da matrícula 93.579 do 10º Registro de Imóveis da Capital. O vendedor não tem ficha de firma na serventia; carimbo, etiqueta e assinatura fogem do padrão; e o selo 1155AA0403684, do 1º Tabelião de Notas e de Protesto de Taboão da Serra, foi reutilizado ou falsificado.",
+   "obs": null,
+   "texto": "COMUNICADO CG Nº 1022/2026 PROCESSO Nº 2026/8.26.000017524.0 – SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, acerca da suposta ocorrência de fraude em reconhecimento de firma por semelhança, atribuído ao 9° Tabelião de Protesto de Letras e Títulos da referida Capital, do vendedor Antonio Carlos Vilela, inscrito no CPF n° 873.***.***- 53, em Instrumento Particular de Compromisso de Compra e Venda de Bens Imóveis, datado de 15/04/2009, no qual figura como compradora Eliana Porcino, inscrita no CPF n° 111.***.***-01, e que tem como objeto a transferência de 50% do imóvel de matrícula 93.579 do 10º Oficial de Registro de Imóveis da referida Comarca, tendo em vista que o referido vendedor não possui ficha de firma na Serventia, bem como a utilização de carimbo, etiqueta e assinatura do escrevente fora dos padrões da Unidade, além da reutilização ou falsificação do selo n° 1155AA0403684, atribuído ao 1º Tabelião de Notas e de Protesto de Letras e Títulos da Comarca de Taboão da Serra."
+  },
+  {
+   "d": "17/12/2026",
+   "ed": 4580,
+   "fonte": "DEJESP, Caderno 1, Subseção III, EXTRAJUDICIAL, Dicoge 5.1 — edição 4580",
+   "num": "CG 1023/2026",
+   "proc": "2026/8.26.000006508.9",
+   "origem": "SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS",
+   "serv": "26º Tabelião de Notas da Capital (escritura e cartões de firma); imóvel no RI de Sumaré",
+   "tipo": [
+    "Escritura (bloqueio)",
+    "Cartão de firma (bloqueio)"
+   ],
+   "ri": true,
+   "selos": [],
+   "matriculas": [
+    "4.954 (RI de Sumaré)"
+   ],
+   "resumo": "A 2ª Vara de Registros Públicos da Capital bloqueou a escritura de compra e venda lavrada no 26º Tabelião de Notas da Capital (Livro 3034, págs. 371/374, de 14/11/2012), que tem por objeto o imóvel da matrícula 4.954 do Registro de Imóveis de Sumaré, e os cartões de firma dos vendedores e da compradora, porque terceiros, com documentos falsos, teriam se passado pelas partes.",
+   "obs": null,
+   "texto": "COMUNICADO CG Nº 1023/2026 PROCESSO Nº 2026/8.26.000006508.9 – SÃO PAULO – JUIZ DE DIREITO DA 2ª VARA DE REGISTROS PÚBLICOS A Corregedoria-Geral da Justiça COMUNICA, para conhecimento geral, o recebimento de informações do Juízo supramencionado, sobre a r. Decisão, proferida pelo referido Juiz de Direito, acerca dos bloqueios abaixo: - da Escritura Pública de Compra e Venda, lavrada junto ao 26º Tabelião de Notas da referida Comarca, Livro 3034, Páginas 371/374, datada de 14/11/2012, na qual figuram como outorgantes vendedores Marcos Antonio Terribile, inscrito no CPF n° 865.***.***-34 e sua esposa Rosiris do Carmo Tessariolli Terribile, inscrita no CPF n° 024.***.***-03, e como outorgada compradora Cristiane Regina da Silva, inscrita no CPF n° 291.***.***-13, e que tem como objeto o imóvel de matrícula nº 4.954 do Oficial de Registro de Imóveis, Títulos e Documentos e Civil de Pessoa Jurídica da Comarca de Sumaré, tendo em vista que, supostamente, terceiros, munidos de documentos falsos, passaram-se pelos referidos outorgantes vendedores e outorgada compradora; - do Cartão de Firma em nome de Marcos Antonio Terribile, inscrito no CPF n° 865.***.***-34, depositado perante o 26º Tabelião de Notas da referida Comarca, tendo em vista que, supostamente, terceiro, munido de documento falso, passou-se pelo referido signatário; - do Cartão de Firma em nome de Rosiris do Carmo Tessariolli Terribile, inscrita no CPF n° 024.***.***-03, depositado perante o 26º Tabelião de Notas da referida Comarca, tendo em vista que, supostamente, terceiro, munido de documento falso, passou-se pela referida signatária; e - do Cartão de Firma em nome de Cristiane Regina da Silva, inscrita no CPF n° 291.***.***-13, depositado perante o 26º Tabelião de Notas da referida Comarca, tendo em vista que, supostamente, terceiro, munido de documento falso, passou-se pela referida signatária."
+  },
   {
    "d": "11/12/2026",
    "ed": 4576,
