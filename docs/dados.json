@@ -1409,34 +1409,35 @@
  ],
  "dias": [
   {
-   "d": "17/12/2026",
-   "wd": "quinta-feira",
+   "d": "18/12/2026",
+   "wd": "sexta-feira",
    "sem": null,
    "nac": null,
    "pend": [
     "DJEN"
    ],
-   "fonte": "DEJESP (edição 4580) — DJEN pendente"
+   "fonte": "DEJESP (edição 4581) — DJEN pendente"
+  },
+  {
+   "d": "17/12/2026",
+   "wd": "quinta-feira",
+   "sem": null,
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (edição 4580)"
   },
   {
    "d": "16/12/2026",
    "wd": "quarta-feira",
    "sem": null,
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (edição 4579) — DJEN pendente"
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (edição 4579)"
   },
   {
    "d": "15/12/2026",
    "wd": "terça-feira",
    "sem": null,
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (edição 4578) — DJEN pendente"
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (edição 4578)"
   },
   {
    "d": "14/12/2026",
@@ -2821,6 +2822,72 @@
  ],
  "assis": [
   {
+   "d": "17/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4009222-69.2026.8.26.0047",
+   "cls": "Mandado de Segurança Cível — impetrado contra o Oficial de Registro de Imóveis, Títulos e Documentos e Civil de Pessoas Jurídicas de Assis",
+   "parte": "M.R. Administração de Imóveis e Transportes Ltda. (impetrante); Oficial de Registro de Imóveis, Títulos e Documentos e Civil de Pessoas Jurídicas da Comarca de Assis/SP e Estado de São Paulo (impetrados)",
+   "tema": "Mandado de segurança contra o Oficial do RI/RTD/RCPJ de Assis e o Estado de São Paulo, distribuído por engano à UPJ das Varas Cíveis (EPROC). O juiz declarou competente a Vara da Fazenda Pública de Assis (sistema SAJ) e mandou a impetrante reprotocolar a ação lá, cancelando-se a do EPROC. A publicação não diz o objeto do mandado de segurança nem fixa prazo ao Oficial.",
+   "texto": "v. Observo que houve equívoco na distribuição dos presentes autos a este juízo porque figura no polo passivo o impetrado OFICIAL DE REGISTRO DE IMÓVEIS, TÍTULOS E DOCUMENTOS E CIVIL DE PESSOAS JURÍDICAS DA COMARCA DE ASSIS/SP e ESTADO DE SÃO PAULO. Portanto, o juízo competente é o da VARA DA FAZENDA PÚBLICA DA COMARCA DE ASSIS/SP. Considerando que a Vara da Fazenda Pública local atualmente utiliza o sistema SAJ e não há integração direta entre EPROC e SAJ, não é possível redistribuir um processo de forma automática entre os dois sistemas. Segundo o Comunicado Conjunto TJSP nº 200/2025, ações devem ser ajuizadas diretamente no sistema correto, conforme a competência da unidade judiciária. Redistribuições entre SAJ e EPROC não são permitidas como forma de contornar essa obrigatoriedade. Por ser assim, deverá a parte autora reprotocolar o processo no sistema correto (SAJ - na Vara da Fazenda Pública local), anexando os documentos pertinentes. Publique-se o presente com urgência. Após, providencie o cancelamento da presente ação no sistema EPROC. Int.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 17/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40092226920268260047"
+  },
+  {
+   "d": "17/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "1002661-17.2025.8.26.0047",
+   "cls": "Usucapião (Usucapião Extraordinária)",
+   "parte": "Eliane de Oliveira Camargo (autora); Oficial do Serviço de Registro de Imóveis (manifestação)",
+   "tema": "Ato ordinatório: o Oficial do SRI (Serviço de Registro de Imóveis) deve se manifestar sobre o laudo do evento 96. A publicação não fixa prazo.",
+   "texto": "ATO ORDINATÓRIO Manifeste-se o Oficial do SRI acerca do laudo do evento 96.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 17/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=10026611720258260047"
+  },
+  {
+   "d": "17/12/2026",
+   "org": "Foro de Assis – 2ª Vara Cível (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "1011142-03.2024.8.26.0047",
+   "cls": "Retificação de Registro de Imóvel (Retificação de Área de Imóvel)",
+   "parte": "Cleuza Teresinha Bueno dos Santos (requerente); Oficial de Registro de Imóveis da Comarca de Assis (destinatário do mandado)",
+   "tema": "Sentença de procedência: determinou a retificação das matrículas nº 54.658 e nº 54.659 do RI de Assis para que conste Cleuza Terezinha Bueno dos Santos como única proprietária, excluindo-se Cicero Odilon dos Santos da condição de coproprietário, preservados o estado civil e o regime de bens da adquirente, conforme o título registrado no R.02 da matrícula nº 19.492. Após o trânsito em julgado, será expedido mandado ao Oficial para cumprimento. A publicação não fixa prazo ao Oficial.",
+   "texto": "Diante do exposto e do que mais dos autos consta, JULGO PROCEDENTE o pedido, para resolver o mérito, na forma do artigo 487, I, do Código de Processo Civil, e DETERMINO a retificação das matrículas nº 54.658 e nº 54.659 do Oficial de Registro de Imóveis da Comarca de Assis, para que, no campo dos proprietários, passe a constar CLEUZA TEREZINHA BUENO DOS SANTOS como única proprietária dos imóveis, excluindo-se CICERO ODILON DOS SANTOS da condição de coproprietário, preservadas as informações relativas ao estado civil da adquirente e ao regime de bens de seu casamento, em conformidade com o título aquisitivo registrado sob o R.02 da matrícula nº 19.492, do referido cartório. Após o trânsito em julgado, expeça-se mandado ao Oficial de Registro de Imóveis da Comarca de Assis, para cumprimento da retificação determinada. Custas pela requerente, que as adiantou (artigo 88 do Código de Processo Civil). Sem condenação em honorários, por se tratar de procedimento de jurisdição voluntária, sem litigiosidade. Ciência ao Ministério Público. Em caso de recurso, os autos deverão ser remetidos à Segunda Instância sem qualquer pendência (juntada de petições, expedientes pendentes de assinatura, certificação de publicações, de recolhimento de custas iniciais e preparo, cadastro atualizado de Advogados e outros) nos termos do § 1º do Art. 1.275 do CNSCGJ. Deverá, ainda, a Serventia certificar o valor do preparo (valor devido) e a quantia efetivamente recolhida, caso a parte apelante não seja beneficiária da justiça gratuita. Providencie o necessário para vinculação da utilização do documento (guia DARE-SP) ao número do processo de todos os recolhimentos realizados no curso do processo nos termos do § 6º do art. 1093 da NSCGJ, certificando nos autos. Certifique a Serventia a existência ou não da mídia nos autos. No caso da existência de mídia de oitiva, precatória, prova emprestada ou outra prova digital, deverá ser feito, pela serventia, o download e o upload para somente após enviar os autos ao E. Tribunal. Atente-se a Serventia. Transitada em julgado, se nada for requerido, arquivem-se os autos com as cautelas de praxe. P.R.I.",
+   "fonte": "DJEN — TJSP, órgão Foro de Assis - 2ª Vara Cível (código 92075), 17/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=10111420320248260047"
+  },
+  {
+   "d": "16/12/2026",
+   "org": "Foro de Assis – 2ª Vara Cível (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "0002584-88.2026.8.26.0047",
+   "cls": "Cumprimento de Sentença — Compra e Venda (carta de adjudicação com nota de exigência do RI de Assis)",
+   "parte": "Joventina dos Santos (exequente); José Maurilio Silva e outros (executados); Registro de Imóveis de Assis (destinatário do ofício)",
+   "tema": "A carta de adjudicação do lote B da matrícula nº 43.084 recebeu a Nota de Exigência nº 279693 do RI de Assis (projeto de desdobro aprovado pela Prefeitura, inscrições cadastrais dos dois lotes, guia de ITBI do lote adjudicado e coordenadas geodésicas no SIG-RI). O juiz mandou oficiar ao Registro de Imóveis de Assis, comunicando as providências em curso e solicitando a manutenção da prenotação nº 279693 pelo prazo máximo que a lei admitir; perito com 10 dias para dizer se aceita complementar o trabalho; Prefeitura com 30 dias para informar o procedimento do desdobro e da guia de ITBI. Cabe à exequente acompanhar os expedientes no RI.",
+   "texto": "Vistos. A exequente informa que o Registro de Imóveis de Assis, ao receber a carta de adjudicação do lote B da matrícula nº 43.084, expediu a Nota de Exigência nº 279693. São exigidos o projeto de desdobro aprovado pela Prefeitura, a identificação das inscrições cadastrais dos dois lotes, a guia de ITBI do lote adjudicado e o lançamento das coordenadas geodésicas do imóvel no SIG-RI por profissional credenciado. Pede que os autos não sejam arquivados, a intimação do perito judicial e da Prefeitura Municipal de Assis para atender às exigências e ofício ao Registro de Imóveis para a manutenção da prenotação (fls. 74/79). O registro da carta de adjudicação é a finalidade do título, e as exigências dependem de providências técnicas e administrativas que podem ser articuladas nestes autos. Delibero: a) os atos destinados ao registro da carta de adjudicação tramitarão neste cumprimento de sentença, que não será arquivado enquanto não concluído o registro; b) intime-se o perito nomeado nos autos principais para que, em 10 (dez) dias, informe se aceita complementar seu trabalho, com o projeto de desdobro para aprovação municipal, a planta e o memorial descritivo adequados às normas vigentes e o lançamento das coordenadas geodésicas no SIG-RI, se credenciado junto ao ONR, apresentando estimativa de honorários. Com a resposta, deliberar-se-á sobre o custeio. Não aceitando, a exequente poderá indicar profissional habilitado de sua confiança; c) oficie-se à Prefeitura Municipal de Assis, com cópia da sentença, da carta de adjudicação e da nota de exigência, para que informe, em 30 (trinta) dias, o procedimento e os documentos necessários à aprovação do desdobro do imóvel cadastrado no Setor 003, Quadra 252, Lote 025, e à atribuição de inscrição cadastral aos lotes resultantes, bem como para a emissão da guia de ITBI da adjudicação do lote B; d) oficie-se ao Registro de Imóveis de Assis, comunicando as providências em curso e solicitando a manutenção da prenotação nº 279693 pelo prazo máximo que a lei admitir. Caberá à exequente acompanhar os expedientes junto à Prefeitura e ao Registro de Imóveis. Prosseguem, no mais, as intimações determinadas a fls. 69/70. Int.",
+   "fonte": "DJEN — TJSP, órgão Foro de Assis - 2ª Vara Cível (código 92075), 16/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=00025848820268260047"
+  },
+  {
+   "d": "16/12/2026",
+   "org": "Foro de Assis – 2ª Vara Cível (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "0001249-16.1998.8.26.0047",
+   "cls": "Execução de Título Extrajudicial — mandado de averbação devolvido com nota de exigência",
+   "parte": "Marcos Campos Dias Paião (exequente); Pedro Lopes da Cruz e Marcelo Rodrigues Lopes da Cruz (executados); Banco Mercantil de São Paulo S.A. (cedente)",
+   "tema": "O Registro de Imóveis devolveu com nota de exigência o mandado de averbação de fls. 237 (a publicação diz só \"Registro de Imóveis\", sem nomear a serventia). O juiz mandou retificar o mandado para constar: a) o cancelamento da hipoteca cedular da Av. 01 da matrícula nº 78.025 e do registro da Cédula de Crédito Comercial nº 8.573, ficha nº 2117, do Livro 3 - Registro Auxiliar; b) que a ordem não alcança a penhora do item \"D\" da Av. 01, determinada pela 1ª Vara do Trabalho de Assis (autos nº 0003800-08.2008.5.15.0036), que só aquele juízo pode desfazer. Cabe ao exequente protocolar o mandado retificado; sem prazo ao Oficial.",
+   "texto": "Vistos. O Registro de Imóveis devolveu o mandado de averbação de fls. 237 com nota de exigência. Pede que se esclareça se o cancelamento alcança a penhora do item \"D\" da Av. 01 da matrícula nº 78.025, determinada pela 1ª Vara do Trabalho de Assis nos autos nº 0003800-08.2008.5.15.0036, e o registro da Cédula de Crédito Comercial nº 8.573, no Livro 3 - Registro Auxiliar. O exequente pede que o mandado abranja ambos, sustentando que a adjudicação do imóvel antecedeu a penhora trabalhista (fls. 241/243). A penhora trabalhista não pode ser cancelada por este Juízo. A constrição foi determinada pela Justiça do Trabalho, e só o Juízo que a ordenou pode desfazê-la. A alegação de que a adjudicação, anterior, torna a penhora ineficaz deve ser deduzida perante a 1ª Vara do Trabalho de Assis. O registro da cédula no Livro 3 pode ser cancelado. Ele dá publicidade à garantia hipotecária a que a cédula se vincula, e o exequente, cessionário do crédito e titular da garantia, renunciou à hipoteca e pede o cancelamento. O banco cedente, intimado, não se opôs (fls. 236). Diante do exposto, retifique-se o mandado de averbação de fls. 237, para que dele conste: a) o cancelamento da hipoteca cedular da Av. 01 da matrícula nº 78.025 e do registro da Cédula de Crédito Comercial nº 8.573, ficha nº 2117, do Livro 3 - Registro Auxiliar, a ela vinculado; b) que a ordem não alcança a penhora do item \"D\" da Av. 01, determinada pela 1ª Vara do Trabalho de Assis nos autos nº 0003800-08.2008.5.15.0036. Cabe ao exequente o protocolo do mandado retificado. Após, retornem os autos ao arquivo. Int.",
+   "fonte": "DJEN — TJSP, órgão Foro de Assis - 2ª Vara Cível (código 92075), 16/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=00012491619988260047"
+  },
+  {
+   "d": "15/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4006779-48.2026.8.26.0047",
+   "cls": "Usucapião",
+   "parte": "Ivete dos Santos Sanches (autora); Oficial de Registro de Imóveis (manifestação sobre o laudo)",
+   "tema": "Conforme exposto pelo Oficial de Registro de Imóveis, o juiz nomeou perito para elaborar memorial descritivo e planta do imóvel usucapiendo (laudo em 30 dias depois de reservados os honorários). Com o laudo, vista ao CRI (Cartório de Registro de Imóveis) para se manifestar em 10 dias.",
+   "texto": "Vistos. Para elaboração do memorial descritivo e planta do imóvel usucapiendo, conforme exposto pelo Oficial de Registro de Imóveis, nomeio o perito LUCAS DESCROVE FRANCO, CPF [omitido], fixando seus honorários em 58 UFESPs, nos termos da Resolução n. 910/2023 (Item 2 – Engenharia/Arquitetura - 9.Usucapião – Grau I). Aguarde-se por 15 dias para que informe a este juízo se aceita tal encargo. Em sendo positivo, considerando que se trata de parte beneficiária da justiça gratuita, oficie-se ao Gabinete da Defensoria Geral do Estado, nos termos estabelecido na Resolução PGE nº 32, de 30.11.2004, bem como na Resolução Conjunta PGE-DPG nº 07/06, solicitando as providências cabíveis para que seja realizado o depósito da verba honoraria. Aguarde-se por 30 (trinta) dias a resposta do ofício. Decorridos, no silêncio, reitere-se. Cadastre-se, ainda, esta nomeação junto ao Portal dos Auxiliares da Justiça do E. TJSP. Com a reserva dos honorários, intime-se o perito para dar início aos trabalhos, devendo realizar a entrega do laudo em 30 dias. Com o laudo, dê-se vista ao CRI para que se manifeste em 10 dias e, após, intime-se a parte autora para que se manifeste. Oportunamente, tornem conclusos. Fica a z. serventia autorizada à prática dos atos meramente ordinatórios, como intimação, ciência, movimentação processual e demais atos análogos, independentemente de novo despacho ou decisão, nos termos do art. 203, § 4º, do Código de Processo Civil. Int.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 15/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40067794820268260047"
+  },
+  {
    "d": "14/12/2026",
    "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
    "num": "4006510-09.2026.8.26.0047",
@@ -3642,7 +3709,8 @@
   "complemento-2026-11-30-djen-26-a-30-11",
   "complemento-2026-12-02-djen-01-e-02-12",
   "complemento-2026-12-10-djen-03-a-10-12",
-  "complemento-2026-12-14-djen-11-e-14-12"
+  "complemento-2026-12-14-djen-11-e-14-12",
+  "complemento-2026-12-17-djen-15-a-17-12 (trazido da página Jurisprudência Registral)"
  ],
  "origem": [
   {
