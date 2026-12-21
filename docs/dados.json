@@ -1409,6 +1409,16 @@
  ],
  "dias": [
   {
+   "d": "21/12/2026",
+   "wd": "segunda-feira",
+   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 21/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026). A edição 4581 publica aviso de que, nos termos dos Provimentos CSM nº 2.813/2025 e nº 2.850/2026, não haverá expediente forense e administrativo de 20/12/2026 a 06/01/2027, e atos da Presidência da Seção de Direito Privado citam o recesso de 19/12/2026 a 06/01/2027. DJEN não lido (bloqueio por país).",
+   "nac": null,
+   "pend": [
+    "DJEN"
+   ],
+   "fonte": "DEJESP (sem edição) — DJEN pendente"
+  },
+  {
    "d": "18/12/2026",
    "wd": "sexta-feira",
    "sem": null,
