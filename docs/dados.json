@@ -1409,6 +1409,16 @@
  ],
  "dias": [
   {
+   "d": "25/12/2026",
+   "wd": "sexta-feira",
+   "sem": "Natal e recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 25/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN não lido (bloqueio por país).",
+   "nac": null,
+   "pend": [
+    "DJEN"
+   ],
+   "fonte": "DEJESP (sem edição) — DJEN pendente"
+  },
+  {
    "d": "24/12/2026",
    "wd": "quinta-feira",
    "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 24/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN não lido (bloqueio por país).",
