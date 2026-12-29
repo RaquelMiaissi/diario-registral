@@ -1409,74 +1409,63 @@
  ],
  "dias": [
   {
-   "d": "28/12/2026",
-   "wd": "segunda-feira",
-   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 28/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN não lido (bloqueio por país).",
+   "d": "29/12/2026",
+   "wd": "terça-feira",
+   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 29/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN não lido (bloqueio por país).",
    "nac": null,
    "pend": [
     "DJEN"
    ],
    "fonte": "DEJESP (sem edição) — DJEN pendente"
+  },
+  {
+   "d": "28/12/2026",
+   "wd": "segunda-feira",
+   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 28/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN consultado pelo navegador do Mac em 28/12/2026: nenhuma publicação do órgão Intimação de Acordãos (92345) nem dos órgãos do Foro de Assis nesta data.",
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (sem edição)"
   },
   {
    "d": "25/12/2026",
    "wd": "sexta-feira",
-   "sem": "Natal e recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 25/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN não lido (bloqueio por país).",
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (sem edição) — DJEN pendente"
+   "sem": "Natal e recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 25/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN consultado pelo navegador do Mac em 28/12/2026: nenhuma publicação do TJSP nesta data.",
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (sem edição)"
   },
   {
    "d": "24/12/2026",
    "wd": "quinta-feira",
-   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 24/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN não lido (bloqueio por país).",
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (sem edição) — DJEN pendente"
+   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 24/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN consultado pelo navegador do Mac em 28/12/2026: nenhuma publicação do órgão Intimação de Acordãos (92345) nem dos órgãos do Foro de Assis nesta data.",
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (sem edição)"
   },
   {
    "d": "23/12/2026",
    "wd": "quarta-feira",
-   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 23/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN não lido (bloqueio por país).",
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (sem edição) — DJEN pendente"
+   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 23/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN consultado pelo navegador do Mac em 28/12/2026: nenhuma publicação do órgão Intimação de Acordãos (92345) nem dos órgãos do Foro de Assis nesta data.",
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (sem edição)"
   },
   {
    "d": "22/12/2026",
    "wd": "terça-feira",
-   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 22/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN não lido (bloqueio por país).",
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (sem edição) — DJEN pendente"
+   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 22/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026, que avisa não haver expediente forense e administrativo de 20/12/2026 a 06/01/2027). DJEN consultado pelo navegador do Mac em 28/12/2026: nenhuma publicação do órgão Intimação de Acordãos (92345) nem dos órgãos do Foro de Assis nesta data.",
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (sem edição)"
   },
   {
    "d": "21/12/2026",
    "wd": "segunda-feira",
-   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 21/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026). A edição 4581 publica aviso de que, nos termos dos Provimentos CSM nº 2.813/2025 e nº 2.850/2026, não haverá expediente forense e administrativo de 20/12/2026 a 06/01/2027, e atos da Presidência da Seção de Direito Privado citam o recesso de 19/12/2026 a 06/01/2027. DJEN não lido (bloqueio por país).",
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (sem edição) — DJEN pendente"
+   "sem": "Recesso judiciário de fim de ano: DEJESP sem edição do Caderno 1 para 21/12/2026 (API consultada às 08h10 de Brasília, também com diarioFuturo=true; a última edição devolvida é a 4581, de 18/12/2026). A edição 4581 publica aviso de que, nos termos dos Provimentos CSM nº 2.813/2025 e nº 2.850/2026, não haverá expediente forense e administrativo de 20/12/2026 a 06/01/2027, e atos da Presidência da Seção de Direito Privado citam o recesso de 19/12/2026 a 06/01/2027. DJEN consultado pelo navegador do Mac em 28/12/2026: nenhuma publicação do órgão Intimação de Acordãos (92345) nem dos órgãos do Foro de Assis nesta data.",
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (sem edição)"
   },
   {
    "d": "18/12/2026",
    "wd": "sexta-feira",
    "sem": null,
-   "nac": null,
-   "pend": [
-    "DJEN"
-   ],
-   "fonte": "DEJESP (edição 4581) — DJEN pendente"
+   "nac": 0,
+   "fonte": "DJEN + DEJESP (edição 4581)"
   },
   {
    "d": "17/12/2026",
@@ -2882,6 +2871,83 @@
  ],
  "assis": [
   {
+   "d": "18/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4005291-58.2026.8.26.0047",
+   "cls": "Procedimento Comum Cível — sentença com ordem de cancelamento de averbação no RI de Assis",
+   "parte": "Diego Marzola da Silva e Letícia Souza Felix Costa Marzola (autores); Banco Santander (Brasil) S.A. (réu); 1º Oficial de Registro de Imóveis de Assis, como consta da publicação (destinatário da comunicação)",
+   "tema": "Sentença de improcedência: revogou, com efeitos imediatos, a tutela de urgência (eventos 16, 35 e 77) e mandou comunicar a revogação, desde logo e independentemente do trânsito em julgado, ao Oficial de Registro de Imóveis de Assis, para o cancelamento da averbação da restrição judicial AV.12 da matrícula 67.058, e ao leiloeiro oficial. A publicação não fixa prazo ao Oficial.",
+   "texto": "SENTENÇA Ante o exposto, nos termos do artigo 487, inciso I, do Código de Processo Civil, resolvo o mérito e JULGO IMPROCEDENTES os pedidos formulados por DIEGO MARZOLA DA SILVA e LETICIA SOUZA FELIX COSTA MARZOLA em face de BANCO SANTANDER (BRASIL) S.A. Por consequência, revogo a tutela de urgência deferida no evento 16 e mantida nos eventos 35 e 77, com efeitos imediatos (artigo 1.012, § 1º, inciso V, do Código de Processo Civil). Comunique-se a revogação, desde logo e independentemente do trânsito em julgado, ao 1º Oficial de Registro de Imóveis de Assis, para o cancelamento da averbação da restrição judicial (AV.12/M.67.058), e ao leiloeiro oficial. Em razão da sucumbência, condeno os autores ao pagamento das custas e despesas processuais e dos honorários advocatícios do patrono do réu, que fixo em 10% (dez por cento) do valor atualizado da causa (R$ 581.759,48, Ev. 35), nos termos do artigo 85, § 2º, do Código de Processo Civil. Comunique-se a prolação da presente sentença ao Eg. Tribunal de Justiça, nos autos do agravo de instrumento nº 4134353-98.2026.8.26.0000, interposto pela parte ré. Oportunamente, arquivem-se os autos com as cautelas de praxe. Publique-se. Intimem-se.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 18/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40052915820268260047"
+  },
+  {
+   "d": "18/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4007902-81.2026.8.26.0047",
+   "cls": "Procedimento Comum Cível — averbação da existência da ação (Nota de Exigência nº 279966 do RI de Assis)",
+   "parte": "RABR Empreendimentos Imobiliários Ltda. (autora); Residencial Sambra SPE Ltda., Milton Antonio Leite, Marcia Fernanda Vilas Boas Leite e Milton Antonio Leite - Imóveis (réus); Oficial de Registro de Imóveis de Assis (nota de exigência)",
+   "tema": "Por causa da Nota de Exigência nº 279966 do RI de Assis (matrícula-mãe nº 80.299 sem área particular disponível; 48 das 89 matrículas derivadas já transferidas a terceiros), o juiz rejeitou os embargos de declaração, limitou a averbação da existência da ação às 41 matrículas que continuam em nome da Residencial Sambra SPE Ltda. e mandou expedir com urgência nova certidão judicial com essas 41 matrículas, excluídas a matrícula-mãe e as 48 transferidas. Manteve o indeferimento do bloqueio das matrículas. A decisão registra que, segundo a nota, os efeitos da prenotação cessam em 21/12/2026; cabe à parte interessada apresentar a nova certidão ao Registro de Imóveis.",
+   "texto": "Vistos. Trata-se de embargos de declaração opostos pelos requeridos no evento 43 contra a decisão do evento 8, que deferiu parcialmente a tutela de urgência para determinar a averbação da existência da presente ação nas matrículas imobiliárias indicadas, indeferindo, contudo, o bloqueio dos imóveis. Alegam os embargantes a existência de omissões, contradições e obscuridades, requerendo a revogação da averbação ou, subsidiariamente, sua limitação a 25 lotes, bem como a suspensão dos efeitos da decisão. A parte autora apresentou manifestação no evento 64, requerendo a rejeição dos embargos e reiterando o pedido de bloqueio cautelar das matrículas remanescentes do empreendimento, bem como de outros imóveis pertencentes aos requeridos. É o relatório. Os embargos de declaração não comportam acolhimento. A decisão embargada examinou suficientemente os requisitos da tutela de urgência, distinguindo expressamente a averbação da existência da demanda do bloqueio das matrículas imobiliárias, não se verificando omissão, obscuridade ou contradição a ser sanada, nos termos do artigo 1.022 do Código de Processo Civil. As alegações relativas aos pagamentos realizados, às negociações entre as partes e à extensão da obrigação contratual constituem questões controvertidas que demandam análise mais aprofundada, não sendo possível sua resolução nesta fase de cognição sumária. Por outro lado, a Nota de Exigência nº 279966, expedida pelo Oficial de Registro de Imóveis de Assis e apresentada no evento 54, demonstra a necessidade de adequação da medida anteriormente deferida à atual situação registral dos imóveis. Conforme informado pelo registrador, a matrícula nº 80.299 não possui mais área particular disponível para averbação, enquanto 48 das 89 matrículas derivadas já foram transferidas a terceiros, permanecendo apenas 41 matrículas em nome da requerida Residencial Sambra SPE Ltda. Nesse contexto, mostra-se adequada a limitação da averbação da existência da presente ação às matrículas que ainda integram o patrimônio da requerida, preservando-se a publicidade da controvérsia sem atingir imóveis já transferidos a terceiros estranhos à demanda. Quanto ao pedido de bloqueio cautelar, mantenho o indeferimento anteriormente determinado. Embora a alienação dos lotes demonstre a continuidade da comercialização do empreendimento, tal circunstância, por si só, não evidencia fraude ou risco concreto suficiente para justificar a indisponibilidade dos imóveis. Ademais, permanece controvertida a extensão da obrigação contratual, especialmente diante das alegações de pagamentos, negociações posteriores e eventual disponibilização de lotes à autora, questões que deverão ser esclarecidas mediante o regular contraditório. O bloqueio indiscriminado das matrículas remanescentes, assim como dos demais imóveis indicados pela autora no evento 64, revela-se, por ora, medida excessiva, não estando demonstrada sua imprescindibilidade para assegurar o resultado útil do processo, nos termos dos artigos 300 e 301 do Código de Processo Civil. A averbação da existência da ação constitui, neste momento, providência suficiente e proporcional, sem impedir a circulação dos imóveis ou antecipar o reconhecimento do direito material discutido. Diante do exposto: 1. REJEITO os embargos de declaração opostos no evento 43, por inexistirem os vícios previstos no artigo 1.022 do Código de Processo Civil. 2. Com fundamento no artigo 296 do Código de Processo Civil, ADEQUO parcialmente a tutela provisória deferida no evento 8, para limitar a averbação da existência da presente ação às 41 matrículas imobiliárias que permanecem em nome da requerida Residencial Sambra SPE Ltda., conforme individualizadas na Nota de Exigência nº 279966, apresentada no evento 54. 3. Determino a expedição de nova certidão judicial, em substituição à anteriormente expedida no evento 25, com indicação expressa e individualizada das 41 matrículas remanescentes, excluindo-se a matrícula-mãe nº 80.299 e as 48 matrículas já transferidas a terceiros, em observância à exigência formulada pelo Oficial de Registro de Imóveis de Assis. 4. MANTENHO o indeferimento do bloqueio das matrículas imobiliárias, inclusive quanto aos pedidos formulados nos eventos 54 e 64, sem prejuízo de posterior reavaliação diante de elementos concretos que justifiquem a adoção de medida mais gravosa. 5. Indefiro, por ora, o pedido de pesquisas patrimoniais e constrições sobre outros bens dos requeridos, diante da ausência de demonstração suficiente de sua necessidade nesta fase processual. Considerando que, conforme a Nota de Exigência, os efeitos da prenotação cessam em 21/12/2026, providencie a serventia a expedição da certidão com urgência, cabendo à parte interessada promover sua apresentação ao Registro de Imóveis. No mais, prossiga-se nos termos da decisão do evento 8. Int.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 18/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40079028120268260047"
+  },
+  {
+   "d": "18/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4004853-32.2026.8.26.0047",
+   "cls": "Procedimento Comum Cível — ofício ao Oficial de Registro de Imóveis de Assis",
+   "parte": "Raffaella Menegheti Mainardi (autora); Cooperativa de Crédito Uniprime Credicana (ré); Oficial de Registro de Imóveis da Comarca de Assis (destinatário do ofício)",
+   "tema": "O juízo havia determinado (evento 41) ofício ao Oficial de Registro de Imóveis de Assis para esclarecer as diligências de intimação da autora nos protocolos nº 53.455 e nº 53.456, mas não constam dos autos a expedição nem a resposta. Mandou a serventia certificar; se o ofício não foi expedido, expedir com urgência; se foi expedido e não respondido, reiterar, para cumprimento em 15 (quinze) dias, com cópia da decisão do evento 41.",
+   "texto": "Vistos. Saneado o processo, foi determinada a expedição de ofício ao Oficial de Registro de Imóveis da Comarca de Assis, para esclarecer as diligências de intimação da autora nos protocolos nº 53.455 e nº 53.456 (evento 41). As partes não se manifestaram (evento 47), e não consta dos autos a expedição do ofício nem a resposta. Certifique a Serventia se o ofício foi expedido. Não o tendo sido, expeça-se com urgência; expedido e não respondido, reitere-se, para cumprimento em 15 (quinze) dias, com cópia da decisão do evento 41. Com a resposta, manifestem-se as partes no prazo comum de 15 (quinze) dias e tornem conclusos. Int.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 18/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40048533220268260047"
+  },
+  {
+   "d": "18/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4001559-69.2026.8.26.0047",
+   "cls": "Usucapião",
+   "parte": "Barbara Guedes Vasconcelos (autora); Oficial do Registro de Imóveis (manifestação)",
+   "tema": "O Oficial do Registro de Imóveis apontou divergência entre o levantamento técnico do evento 80 e a matrícula 77.471: o perito indicou 6,25 m² de área comum e 51,71 m² de área construída total; a Av. 2 da matrícula registra 9,33688 m² e 54,79688 m². Perito com 15 (quinze) dias para retificar memorial descritivo e croqui ou justificar a divergência; depois, nova vista ao Oficial do Registro de Imóveis por 10 (dez) dias.",
+   "texto": "Vistos. O Oficial do Registro de Imóveis apontou divergência entre o levantamento técnico do evento 80 e a matrícula 77.471. O perito indicou 6,25 m² de área comum e 51,71 m² de área construída total. A averbação 2 da matrícula registra 9,33688 m² e 54,79688 m², respectivamente (evento 88). Intime-se o perito para que, no prazo de 15 (quinze) dias, retifique o memorial descritivo e o croqui, compatibilizando as áreas com a matrícula ou justificando tecnicamente a divergência. Com a retificação, dê-se nova vista ao Oficial do Registro de Imóveis, por 10 (dez) dias, e à autora, por igual prazo. Int.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 18/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40015596920268260047"
+  },
+  {
+   "d": "18/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4007944-33.2026.8.26.0047",
+   "cls": "Usucapião",
+   "parte": "Maurina Pereira Machado (autora); Oficial de Registro de Imóveis (manifestação sobre o laudo)",
+   "tema": "Conforme exposto pelo Oficial de Registro de Imóveis, o juiz nomeou perito para elaborar memorial descritivo e planta do imóvel usucapiendo (laudo em 30 dias depois de reservados os honorários). Com o laudo, vista ao CRI (Cartório de Registro de Imóveis) para se manifestar em 10 dias.",
+   "texto": "Vistos. Para elaboração do memorial descritivo e planta do imóvel usucapiendo, conforme exposto pelo Oficial de Registro de Imóveis, nomeio o perito LUCAS DESCROVE FRANCO, CPF [omitido], fixando seus honorários em 58 UFESPs, nos termos da Resolução n. 910/2023 (Item 2 – Engenharia/Arquitetura - 9.Usucapião – Grau I). Aguarde-se por 15 dias para que informe a este juízo se aceita tal encargo. Em sendo positivo, considerando que se trata de parte beneficiária da justiça gratuita, oficie-se ao Gabinete da Defensoria Geral do Estado, nos termos estabelecido na Resolução PGE nº 32, de 30.11.2004, bem como na Resolução Conjunta PGE-DPG nº 07/06, solicitando as providências cabíveis para que seja realizado o depósito da verba honoraria. Aguarde-se por 30 (trinta) dias a resposta do ofício. Decorridos, no silêncio, reitere-se. Cadastre-se, ainda, esta nomeação junto ao Portal dos Auxiliares da Justiça do E. TJSP. Com a reserva dos honorários, intime-se o perito para dar início aos trabalhos, devendo realizar a entrega do laudo em 30 dias. Com o laudo, dê-se vista ao CRI para que se manifeste em 10 dias e, após, intime-se a parte autora para que se manifeste. Oportunamente, tornem conclusos. Fica a z. serventia autorizada à prática dos atos meramente ordinatórios, como intimação, ciência, movimentação processual e demais atos análogos, independentemente de novo despacho ou decisão, nos termos do art. 203, § 4º, do Código de Processo Civil. Int.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 18/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40079443320268260047"
+  },
+  {
+   "d": "18/12/2026",
+   "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "4001592-93.2025.8.26.0047",
+   "cls": "Usucapião",
+   "parte": "Eduardo Henrique Pereira (autor); Oficial do Registro de Imóveis (informação sobre confrontantes)",
+   "tema": "O Oficial do Registro de Imóveis confirmou os confrontantes e apontou erro na planta: o cadastro municipal do confrontante do lado esquerdo (matrícula nº 73.618) é 004/299/028, e não 004/299/0228 (evento 92). Perito com 10 (dez) dias para apresentar a planta corrigida; depois, partes em 15 dias. Esta publicação não abre nova vista ao Oficial.",
+   "texto": "Vistos. O Oficial do Registro de Imóveis confirmou os confrontantes do imóvel usucapiendo e apontou erro na planta: o cadastro municipal do imóvel confrontante pelo lado esquerdo, objeto da matrícula nº 73.618, é 004/299/028, e não 004/299/0228 (evento 92). Intime-se o perito para que, no prazo de 10 (dez) dias, apresente a planta corrigida, compatibilizando a indicação cadastral com a informação do Registro de Imóveis. Com a juntada, manifestem-se as partes sobre o laudo, a planta e o memorial descritivo, no prazo comum de 15 (quinze) dias. Após, tornem conclusos. Int.",
+   "fonte": "DJEN — TJSP, órgão UPJ da 1ª a 3ª Varas Cíveis da Comarca de Assis (código 110327), 18/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=40015929320258260047"
+  },
+  {
+   "d": "18/12/2026",
+   "org": "Foro de Assis – 2ª Vara Cível (processo judicial, não é ato do Juízo Corregedor Permanente)",
+   "num": "0000014-13.2018.8.26.0047",
+   "cls": "Cumprimento de Sentença (processo principal 1000018-67.2017.8.26.0047) — adjudicação com guia de ITBI apontada pelo Registro de Imóveis",
+   "parte": "Dalva Aparecida Custódio, Deyly Santana da Silveira e Euflozina Missias da Silva; Município de Tarumã (intimado)",
+   "tema": "Republicação ao Município de Tarumã. Como apontou o Registro de Imóveis (a publicação não nomeia a serventia), a guia de ITBI de fls. 95 se refere ao lote nº 50 e não ao lote nº 61, objeto da adjudicação. O Município tem 15 (quinze) dias para esclarecer se a guia corresponde ao lote nº 61 (setor 07, quadra 040, matrícula nº 14.916) ou emitir a guia correta. Sem prazo ao Oficial.",
+   "texto": "Vistos. O Município de Tarumã atendeu ao primeiro item do ofício de fls. 250/251 e juntou o habite-se do imóvel (fls. 255/258). Não respondeu, porém, ao segundo item, relativo à guia de ITBI de fls. 95, que se refere ao lote nº 50 e não ao lote nº 61, objeto da adjudicação, como apontou o Registro de Imóveis. Defiro o pedido de fls. 262. Intime-se o Município de Tarumã, por seu Procurador já cadastrado nos autos (fls. 255), para que, no prazo de 15 (quinze) dias, esclareça se a guia de fls. 95 corresponde ao imóvel do lote nº 61 (setor 07, quadra 040, matrícula nº 14.916) ou, não correspondendo, emita a guia correta do imposto de transmissão. Com a resposta, dê-se vista à exequente pelo prazo de 15 (quinze) dias. Int.",
+   "fonte": "DJEN — TJSP, órgão Foro de Assis - 2ª Vara Cível (código 92075), 18/12/2026",
+   "fonteUrl": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=TJSP&numeroProcesso=00000141320188260047"
+  },
+  {
    "d": "17/12/2026",
    "org": "Foro de Assis – UPJ da 1ª a 3ª Varas Cíveis (processo judicial, não é ato do Juízo Corregedor Permanente)",
    "num": "4009222-69.2026.8.26.0047",
@@ -3770,7 +3836,8 @@
   "complemento-2026-12-02-djen-01-e-02-12",
   "complemento-2026-12-10-djen-03-a-10-12",
   "complemento-2026-12-14-djen-11-e-14-12",
-  "complemento-2026-12-17-djen-15-a-17-12 (trazido da página Jurisprudência Registral)"
+  "complemento-2026-12-17-djen-15-a-17-12 (trazido da página Jurisprudência Registral)",
+  "complemento-2026-12-28-djen-18-a-28-12"
  ],
  "origem": [
   {
